@@ -250,12 +250,15 @@ because they are MITRE's content; look them up at
 
 ## Verifying a release
 
+The examples use the version `v0.1.0`. In every command, write the version of the
+release that you downloaded instead.
+
 Download the files of the release into one directory, then:
 
 ```sh
 sha256sum --check SHA256SUMS
 cosign verify-blob --bundle SHA256SUMS.sigstore.json \
-  --certificate-identity="https://github.com/synt0x-lab/rulemapx/.github/workflows/release.yml@refs/tags/v1.0.0" \
+  --certificate-identity="https://github.com/synt0x-lab/rulemapx/.github/workflows/release.yml@refs/tags/v0.1.0" \
   --certificate-oidc-issuer=https://token.actions.githubusercontent.com SHA256SUMS
 ```
 
@@ -264,8 +267,8 @@ With only some of the files, use `sha256sum --check --ignore-missing SHA256SUMS`
 The files can also be built again from the tag, byte for byte, with Go 1.27.5:
 
 ```sh
-git switch --detach v1.0.0
-tools/release-assets.sh v1.0.0 /tmp/rulemapx-1.0.0
+git switch --detach v0.1.0
+tools/release-assets.sh v0.1.0 /tmp/rulemapx-0.1.0
 ```
 
 ## Building

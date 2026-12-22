@@ -49,7 +49,7 @@ tasks:
       - go test ./internal/build -run '^TestListings$' -update-new
 
   release:prepare:
-    desc: Turn the Unreleased section of CHANGELOG.md into the release and set the version in CITATION.cff; commits nothing (VERSION=vX.Y.Z)
+    desc: Turn the Unreleased section of CHANGELOG.md into the release and set the version in CITATION.cff and the README examples; commits nothing (VERSION=vX.Y.Z)
     requires: { vars: [VERSION] }
     cmds:
       - tools/release-prepare.sh {{.VERSION}}
