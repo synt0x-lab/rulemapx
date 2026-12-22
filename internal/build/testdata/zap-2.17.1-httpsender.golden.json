@@ -1,0 +1,88 @@
+[
+  {
+    "id": "zap:100000",
+    "tool": "zap",
+    "toolVersion": "2.17.1",
+    "ruleId": "100000",
+    "ruleName": "Alert_on_HTTP_Response_Code_Errors.js",
+    "languages": [],
+    "cwe": [
+      388
+    ],
+    "cweOrigin": "field",
+    "configurations": [
+      {
+        "name": "default",
+        "included": false
+      },
+      {
+        "name": "baseline",
+        "included": false,
+        "optIn": "zap-baseline.py"
+      },
+      {
+        "name": "api-scan",
+        "included": true,
+        "optIn": "zap-api-scan.py"
+      },
+      {
+        "name": "full-scan",
+        "included": false,
+        "optIn": "zap-full-scan.py"
+      }
+    ],
+    "maturity": null,
+    "anomalies": [],
+    "source": {
+      "repo": "https://github.com/zaproxy/zaproxy",
+      "ref": "v2.17.1",
+      "commit": "4e3ddc14f423d433dccc6ebd81c474beb3f8078c",
+      "path": "docker/scripts/scripts/httpsender/Alert_on_HTTP_Response_Code_Errors.js",
+      "url": "https://github.com/zaproxy/zaproxy/blob/4e3ddc14f423d433dccc6ebd81c474beb3f8078c/docker/scripts/scripts/httpsender/Alert_on_HTTP_Response_Code_Errors.js#L14"
+    },
+    "extractedAt": "2026-12-22T05:42:00Z",
+    "adapterVersion": "1"
+  },
+  {
+    "id": "zap:100001",
+    "tool": "zap",
+    "toolVersion": "2.17.1",
+    "ruleId": "100001",
+    "ruleName": "Alert_on_Unexpected_Content_Types.js",
+    "languages": [],
+    "cwe": [],
+    "cweOrigin": null,
+    "configurations": [
+      {
+        "name": "default",
+        "included": false
+      },
+      {
+        "name": "baseline",
+        "included": false,
+        "optIn": "zap-baseline.py"
+      },
+      {
+        "name": "api-scan",
+        "included": true,
+        "optIn": "zap-api-scan.py"
+      },
+      {
+        "name": "full-scan",
+        "included": false,
+        "optIn": "zap-full-scan.py"
+      }
+    ],
+    "maturity": null,
+    "anomalies": [],
+    "source": {
+      "repo": "https://github.com/zaproxy/zaproxy",
+      "ref": "v2.17.1",
+      "commit": "4e3ddc14f423d433dccc6ebd81c474beb3f8078c",
+      "path": "docker/scripts/scripts/httpsender/Alert_on_Unexpected_Content_Types.js",
+      "url": "https://github.com/zaproxy/zaproxy/blob/4e3ddc14f423d433dccc6ebd81c474beb3f8078c/docker/scripts/scripts/httpsender/Alert_on_Unexpected_Content_Types.js#L14"
+    },
+    "extractedAt": "2026-12-22T05:42:00Z",
+    "adapterVersion": "1"
+  }
+]

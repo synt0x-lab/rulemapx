@@ -1,0 +1,111 @@
+codeql 2.27.7
+records 2054, with a CWE 1107
+configuration code-scanning: 415
+configuration security-extended: 546
+configuration security-and-quality: 1103
+source tool codeql 2.27.7 MIT codeql-cli/v2.27.7 ddc0325ff08acb437bfaf503904ab96360fb169a
+sha256 of all lines 4d99afedc725599d58193dc27cf24773a9be782be759a8c7c8653178e718c854
+
+actions/argument-injection/critical | Argument injection | [88] tag | github-actions |  | very-high | actions/ql/src/experimental/Security/CWE-088/ArgumentInjectionCritical.ql#L8
+actions/if-expression-always-true/critical | If expression always true | [275] tag | github-actions | security-and-quality | very-high | actions/ql/src/Security/CWE-571/ExpressionIsAlwaysTrueCritical.ql#L8
+actions/untrusted-checkout/medium | Checkout of untrusted code in a non-privileged context | [829] tag | github-actions | security-extended,security-and-quality | medium | actions/ql/src/Security/CWE-829/UntrustedCheckoutMedium.ql#L10
+cpp/badly-bounded-write | Badly bounded write | [120 787 805] tag | c,cpp | code-scanning,security-extended,security-and-quality | high | cpp/ql/src/Security/CWE/CWE-120/BadlyBoundedWrite.ql#L10
+cpp/command-line-injection | Uncontrolled data used in OS command | [78 88] tag | c,cpp | code-scanning,security-extended,security-and-quality | high | cpp/ql/src/Security/CWE/CWE-078/ExecTainted.ql#L10
+cpp/dangerous-use-convert-function | Dangerous use convert function | [125] tag | c,cpp |  | medium | cpp/ql/src/experimental/Security/CWE/CWE-125/DangerousWorksWithMultibyteOrWideCharacters.ql#L5
+cpp/empty-block | Empty branch of conditional | []  | c,cpp | security-and-quality | very-high | cpp/ql/src/Best Practices/Likely Errors/EmptyBlock.ql#L10
+cpp/ignore-return-value-sal | SAL requires inspecting return value | [573 252] tag | c,cpp |  |  | cpp/ql/src/Microsoft/IgnoreReturnValueSAL.ql#L7
+cpp/insecure-generation-of-filename | Insecure generation of filenames | [377] tag | c,cpp |  | medium | cpp/ql/src/experimental/Security/CWE/CWE-377/InsecureTemporaryFile.ql#L5
+cpp/jpl-c/extern-decls-in-header | "extern" declaration in source file | []  | c,cpp |  |  | cpp/ql/src/JPL_C/LOC-3/Rule 13/ExternDeclsInHeader.ql#L5
+cpp/jpl-c/preprocessor-use-ifdef | Conditional compilation | []  | c,cpp |  |  | cpp/ql/src/JPL_C/LOC-4/Rule 20/PreprocessorUseIfdef.ql#L5
+cpp/jsf/av-rule-115 | AV Rule 115 | []  | c,cpp |  |  | cpp/ql/src/jsf/4.13 Functions/AV Rule 115.ql#L6
+cpp/jsf/av-rule-153 | AV Rule 153 | []  | c,cpp |  |  | cpp/ql/src/jsf/4.20 Unions and Bit Fields/AV Rule 153.ql#L5
+cpp/jsf/av-rule-18 | AV Rule 18 | []  | c,cpp |  |  | cpp/ql/src/jsf/4.05 Libraries/AV Rule 18.ql#L5
+cpp/jsf/av-rule-20 | AV Rule 20 | []  | c,cpp |  |  | cpp/ql/src/jsf/4.05 Libraries/AV Rule 20.ql#L5
+cpp/jsf/av-rule-26 | AV Rule 26 | []  | c,cpp |  |  | cpp/ql/src/jsf/4.06 Pre-Processing Directives/AV Rule 26.ql#L5
+cpp/jsf/av-rule-51 | AV Rule 51 | []  | c,cpp |  |  | cpp/ql/src/jsf/4.09 Style/AV Rule 51.ql#L5
+cpp/jsf/av-rule-81 | AV Rule 81 | []  | c,cpp |  | low | cpp/ql/src/jsf/4.10 Classes/AV Rule 81.ql#L5
+cpp/logical-operator-applied-to-flag | Short-circuiting operator applied to flag | [480] tag | c,cpp | security-and-quality | high | cpp/ql/src/Likely Bugs/Likely Typos/ShortCircuitBitMask.ql#L8
+cpp/mistyped-function-arguments | Call to a function with one or more incompatible arguments | []  | c,cpp | security-and-quality | medium | cpp/ql/src/Likely Bugs/Underspecified Functions/MistypedFunctionArguments.ql#L9
+cpp/open-call-with-mode-argument | File opened with O_CREAT flag but without mode argument | [732] tag | c,cpp | code-scanning,security-extended,security-and-quality | high | cpp/ql/src/Security/CWE/CWE-732/OpenCallMissingModeArgument.ql#L8
+cpp/power-of-10/assertion-density | Too few assertions | []  | c,cpp |  |  | cpp/ql/src/Power of 10/Rule 5/AssertionDensity.ql#L5
+cpp/power-of-10/use-of-jmp | Use of setjmp or longjmp | []  | c,cpp |  |  | cpp/ql/src/Power of 10/Rule 1/UseOfJmp.ql#L5
+cpp/quantum-readiness/cbom/unkwon-asymmetric-key-generation | Unknown asymmetric key source generation | []  | c,cpp |  |  | cpp/ql/src/experimental/cryptography/inventory/new_models/UnknownAsymmetricKeyGeneration.ql#L5
+cpp/sql-injection | Uncontrolled data in SQL query | [89] tag | c,cpp | code-scanning,security-extended,security-and-quality | high | cpp/ql/src/Security/CWE/CWE-089/SqlTainted.ql#L10
+cpp/too-many-format-arguments | Too many arguments to formatting function | []  | c,cpp | security-and-quality | high | cpp/ql/src/Likely Bugs/Format/TooManyFormatArguments.ql#L9
+cpp/unterminated-variadic-call | Unterminated variadic call | [121] tag | c,cpp | security-extended,security-and-quality | medium | cpp/ql/src/Security/CWE/CWE-121/UnterminatedVarargsCall.ql#L10
+cpp/user-controlled-null-termination-tainted | User-controlled data may not be null terminated | [170] tag | c,cpp |  |  | cpp/ql/src/Security/CWE/CWE-170/ImproperNullTerminationTainted.ql#L6
+cs/adding-cert-to-root-store | Do not add certificates to the system root store | [327] tag | csharp |  |  | csharp/ql/src/Security Features/CWE-327/DontInstallRootCert.ql#L6
+cs/chained-type-tests | Chain of 'is' tests | []  | csharp | security-and-quality | high | csharp/ql/src/Language Abuse/ChainedIs.ql#L8
+cs/dataset-serialization/defining-potentially-unsafe-xml-serializer | Defining a potentially unsafe XML serializer | []  | csharp |  | medium | csharp/ql/src/experimental/Security Features/Serialization/DefiningPotentiallyUnsafeXmlSerializer.ql#L7
+cs/expose-implementation | Exposing internal representation | [485] tag | csharp | security-and-quality | high | csharp/ql/src/Bad Practices/Implementation Hiding/ExposeRepresentation.ql#L8
+cs/insecure-randomness | Insecure randomness | [338] tag | csharp | code-scanning,security-extended,security-and-quality | high | csharp/ql/src/Security Features/InsecureRandomness.ql#L10
+cs/lock-this | Locking the 'this' object in a lock statement | [662] tag | csharp | security-and-quality | high | csharp/ql/src/Concurrency/LockThis.ql#L8
+cs/null-argument-to-equals | Null argument to Equals(object) | []  | csharp | security-and-quality | high | csharp/ql/src/API Abuse/NullArgumentToEquals.ql#L8
+cs/sql-injection | SQL query built from user-controlled sources | [89] tag | csharp | code-scanning,security-extended,security-and-quality | high | csharp/ql/src/Security Features/CWE-089/SqlInjection.ql#L9
+cs/unsafe-sync-on-field | Futile synchronization on field | [662 366] tag | csharp | security-and-quality | high | csharp/ql/src/Concurrency/FutileSyncOnField.ql#L8
+cs/useless-tostring-call | Redundant ToString() call | []  | csharp | security-and-quality | high | csharp/ql/src/Useless code/RedundantToStringCall.ql#L8
+cs/web/missing-function-level-access-control | Missing function level access control | [285 284 862] tag | csharp | security-extended,security-and-quality | medium | csharp/ql/src/Security Features/CWE-285/MissingAccessControl.ql#L8
+cs/xmldoc/missing-summary | Missing a summary in documentation comment | []  | csharp | security-and-quality | high | csharp/ql/src/Documentation/XmldocMissingSummary.ql#L7
+go/dsn-injection | SQL Data-source URI built from user-controlled sources | [74] tag | go |  |  | go/ql/src/experimental/CWE-74/DsnInjection.ql#L6
+go/insecure-tls | Insecure TLS configuration | [327] tag | go | code-scanning,security-extended,security-and-quality | very-high | go/ql/src/Security/CWE-327/InsecureTLS.ql#L9
+go/ssrf | Uncontrolled data used in network request | [918] tag | go |  | high | go/ql/src/experimental/CWE-918/SSRF.ql#L4
+go/weak-crypto-key | Use of a weak cryptographic key | [326] tag | go | code-scanning,security-extended,security-and-quality | high | go/ql/src/Security/CWE-326/InsufficientKeySize.ql#L8
+java/android/implicit-pendingintents | Use of implicit PendingIntents | [927] tag | java,kotlin | code-scanning,security-extended,security-and-quality | high | java/ql/src/Security/CWE/CWE-927/ImplicitPendingIntents.ql#L10
+java/android/webview-addjavascriptinterface | Access Java object methods through JavaScript exposure | [79] tag | java,kotlin | security-extended,security-and-quality | medium | java/ql/src/Security/CWE/CWE-079/AndroidWebViewAddJavascriptInterface.ql#L3
+java/command-line-injection-experimental | Uncontrolled command line (experimental sinks) | [78 88] tag | java,kotlin |  | high | java/ql/src/experimental/Security/CWE/CWE-078/ExecTainted.ql#L8
+java/contradictory-type-checks | Contradictory type checks | []  | java,kotlin | security-and-quality | very-high | java/ql/src/Likely Bugs/Likely Typos/ContradictoryTypeChecks.ql#L9
+java/duplicate-class | Mostly duplicate class | []  | java,kotlin |  | high | java/ql/src/external/MostlyDuplicateClass.ql#L9
+java/empty-run-method-in-thread | Useless run() method in thread | []  | java,kotlin |  | low | java/ql/src/Likely Bugs/Concurrency/EmptyRunMethodInThread.ql#L8
+java/hardcoded-credential-api-call | Hard-coded credential in API call | [798] tag | java,kotlin |  | low | java/ql/src/Security/CWE/CWE-798/HardcodedCredentialsApiCall.ql#L8
+java/improper-validation-of-array-index-code-specified | Improper validation of code-specified array index | [129] tag | java,kotlin |  | medium | java/ql/src/Security/CWE/CWE-129/ImproperValidationOfArrayIndexCodeSpecified.ql#L9
+java/input-resource-leak | Potential input resource leak | [404 772] tag | java,kotlin | security-and-quality | high | java/ql/src/Likely Bugs/Resource Leaks/CloseReader.ql#L8
+java/java-util-concurrent-scheduledthreadpoolexecutor | Zero threads set for `java.util.concurrent.ScheduledThreadPoolExecutor` | []  | java,kotlin |  | very-high | java/ql/src/Likely Bugs/Concurrency/ScheduledThreadPoolExecutorZeroThread.ql#L2
+java/local-variable-is-never-read | Unread local variable | [561] tag | java,kotlin | security-and-quality | high | java/ql/src/Violations of Best Practice/Dead Code/UnreadLocal.ql#L7
+java/missing-clone-method | No clone method | []  | java,kotlin | security-and-quality | medium | java/ql/src/Likely Bugs/Cloning/MissingMethodClone.ql#L8
+java/non-final-call-in-constructor | Non-final method invocation in constructor | []  | java,kotlin | security-and-quality | very-high | java/ql/src/Likely Bugs/Inheritance/NoNonFinalInConstructor.ql#L8
+java/openstream-called-on-tainted-url | openStream called on URLs created from remote source | [36] tag | java,kotlin |  | medium | java/ql/src/experimental/Security/CWE/CWE-036/OpenStream.ql#L8
+java/quantum/examples/bad-mac-order-encrypt-plaintext-also-in-mac | Bad MAC order: Mac and Encryption share the same plaintext | []  | java,kotlin |  |  | java/ql/src/experimental/quantum/Examples/BadMacOrderMacOnEncryptPlaintext.ql#L4
+java/redundant-assignment | Self assignment | []  | java,kotlin | security-and-quality | very-high | java/ql/src/Likely Bugs/Likely Typos/SelfAssignment.ql#L7
+java/socket-auth-race-condition | Race condition in socket authentication | [421] tag | java,kotlin | security-extended,security-and-quality | medium | java/ql/src/Security/CWE/CWE-421/SocketAuthRace.ql#L8
+java/spring/too-many-beans | Too many beans in file | []  | java,kotlin |  | low | java/ql/src/Frameworks/Spring/Architecture/Refactoring Opportunities/TooManyBeans.ql#L7
+java/tainted-numeric-cast | User-controlled data in numeric cast | [197 681] tag | java,kotlin | code-scanning,security-extended,security-and-quality | high | java/ql/src/Security/CWE/CWE-681/NumericCastTainted.ql#L9
+java/type-mismatch-modification | Type mismatch on container modification | []  | java,kotlin | security-and-quality | very-high | java/ql/src/Likely Bugs/Collections/RemoveTypeMismatch.ql#L9
+java/unsafe-cert-trust | Unsafe certificate trust | [273] tag | java,kotlin | security-extended,security-and-quality | medium | java/ql/src/Security/CWE/CWE-273/UnsafeCertTrust.ql#L10
+java/unused-label | Unused label | [561] tag | java,kotlin | security-and-quality | high | java/ql/src/Violations of Best Practice/Dead Code/UnusedLabel.ql#L8
+java/utils/modelgenerator/summary-models-partial-path | Capture Summary Models Partial Path | []  | java,kotlin |  | low | java/ql/src/utils/modelgenerator/debug/CaptureSummaryModelsPartialPath.ql#L6
+java/xxe | Resolving XML external entity in user-controlled data | [611 776 827] tag | java,kotlin | code-scanning,security-extended,security-and-quality | high | java/ql/src/Security/CWE/CWE-611/XXE.ql#L9
+js/bad-tag-filter | Bad HTML filtering regexp | [20 80 116 184 185 186] tag | javascript,typescript | code-scanning,security-extended,security-and-quality | high | javascript/ql/src/Security/CWE-116/BadTagFilter.ql#L8
+js/comparison-of-identical-expressions | Comparison of identical values | [570 571] tag | javascript,typescript |  | low | javascript/ql/src/Expressions/CompareIdenticalValues.ql#L7
+js/different-kinds-comparison-bypass | Comparison of user-controlled data of different kinds | [807 290] tag | javascript,typescript |  | low | javascript/ql/src/Security/CWE-807/DifferentKindsComparisonBypass.ql#L8
+js/exit-from-finally | Jump from finally | [584] tag | javascript,typescript |  | low | javascript/ql/src/LanguageFeatures/JumpFromFinally.ql#L7
+js/incomplete-html-attribute-sanitization | Incomplete HTML attribute sanitization | [79 116 20] tag | javascript,typescript | code-scanning,security-extended,security-and-quality | high | javascript/ql/src/Security/CWE-116/IncompleteHtmlAttributeSanitization.ql#L10
+js/invalid-prototype-value | Invalid prototype value | [704] tag | javascript,typescript | security-and-quality | high | javascript/ql/src/LanguageFeatures/InvalidPrototype.ql#L7
+js/meta/extraction/missing-metrics | File with missing extraction metrics | []  | javascript,typescript |  | low | javascript/ql/src/meta/extraction-metrics/MissingMetrics.ql#L7
+js/node/cyclic-import | Cyclic module import | []  | javascript,typescript |  | low | javascript/ql/src/NodeJS/CyclicImport.ql#L7
+js/prototype-pollution-utility | Prototype-polluting function | [78 79 94 400 471 915] tag | javascript,typescript | code-scanning,security-extended,security-and-quality | high | javascript/ql/src/Security/CWE-915/PrototypePollutingFunction.ql#L9
+js/regex/unmatchable-caret | Unmatchable caret in regular expression | [561] tag | javascript,typescript | security-and-quality | very-high | javascript/ql/src/RegExp/UnmatchableCaret.ql#L8
+js/similar-script | Similar script | []  | javascript,typescript |  | medium | javascript/ql/src/external/SimilarToplevel.ql#L8
+js/trivial-conditional | Useless conditional | [570 571] tag | javascript,typescript | security-and-quality | very-high | javascript/ql/src/Statements/UselessConditional.ql#L8
+js/untrusted-data-to-external-api | Untrusted data passed to external API | [20] tag | javascript,typescript |  | low | javascript/ql/src/Security/CWE-020/UntrustedDataToExternalAPI.ql#L4
+js/user-controlled-data-decompression | User-controlled file decompression | [522] tag | javascript,typescript |  | high | javascript/ql/src/experimental/Security/CWE-522-DecompressionBombs/DecompressionBombs.ql#L8
+js/zipslip | Arbitrary file access during archive extraction ("Zip Slip") | [22] tag | javascript,typescript | code-scanning,security-extended,security-and-quality | high | javascript/ql/src/Security/CWE-022/ZipSlip.ql#L7
+py/comparison-missing-self | Maybe missing 'self' in comparison | [570 571] tag | python | security-and-quality | very-high | python/ql/src/Expressions/CompareIdenticalValuesMissingSelf.ql#L13
+py/equals-hash-mismatch | Inconsistent equality and hashing | [581] tag | python | security-and-quality | very-high | python/ql/src/Classes/Comparisons/EqualsOrHash.ql#L12
+py/import-shadowed-loop-variable | Import shadowed by loop variable | []  | python |  | very-high | python/ql/src/Imports/ImportShadowedByLoopVar.ql#L10
+py/insecure-temporary-file | Insecure temporary file | [377] tag | python | code-scanning,security-extended,security-and-quality | high | python/ql/src/Security/CWE-377/InsecureTemporaryFile.ql#L5
+py/loop-variable-capture | Loop variable capture | []  | python | security-and-quality | high | python/ql/src/Variables/LoopVariableCapture/LoopVariableCapture.ql#L11
+py/missing-docstring | Missing docstring | []  | python |  | medium | python/ql/src/Statements/DocStrings.ql#L11
+py/old-style-octal-literal | Confusing octal literal | []  | python | security-and-quality | high | python/ql/src/Lexical/OldOctalLiteral.ql#L9
+py/procedure-return-value-used | Use of the return value of a procedure | []  | python | security-and-quality | high | python/ql/src/Functions/UseImplicitNoneReturnValue.ql#L11
+py/quantum-readiness/cbom/symmetric-encryption-algorithms | Symmetric Encryption Algorithms | []  | python |  |  | python/ql/src/experimental/cryptography/inventory/new_models/SymmetricEncryptionAlgorithms.ql#L5
+py/return-or-yield-outside-function | Use of 'return' or 'yield' outside a function | []  | python | security-and-quality | medium | python/ql/src/Statements/ReturnOrYieldOutsideFunction.ql#L11
+py/syntax-error | Syntax error | []  | python | security-and-quality | high | python/ql/src/Imports/SyntaxError.ql#L11
+py/unknown-asymmetric-key-gen-size | Unknown key generation key size | [326] tag | python |  | high | python/ql/src/experimental/cryptography/example_alerts/UnknownAsymmetricKeyGen.ql#L4
+py/use-of-global | Use of the 'global' statement | []  | python |  | very-high | python/ql/src/Variables/Global.ql#L9
+rb/bad-tag-filter | Bad HTML filtering regexp | [116 20 185 186] tag | ruby | code-scanning,security-extended,security-and-quality | high | ruby/ql/src/queries/security/cwe-116/BadTagFilter.ql#L8
+rb/insecure-mass-assignment | Insecure Mass Assignment | [915] tag | ruby | code-scanning,security-extended,security-and-quality | high | ruby/ql/src/queries/security/cwe-915/MassAssignment.ql#L8
+rb/regex/badly-anchored-regexp | Badly anchored regular expression | [20] tag | ruby | code-scanning,security-extended,security-and-quality | high | ruby/ql/src/queries/security/cwe-020/MissingFullAnchor.ql#L8
+rb/use-detect | Use detect | []  | ruby |  | high | ruby/ql/src/experimental/performance/UseDetect.ql#L6
+rust/disabled-certificate-check | Disabled TLS certificate check | [295] tag | rust | code-scanning,security-extended,security-and-quality | high | rust/ql/src/queries/security/CWE-295/DisabledCertificateCheck.ql#L9
+rust/weak-sensitive-data-hashing | Use of a broken or weak cryptographic hashing algorithm on sensitive data | [327 328 916] tag | rust | code-scanning,security-extended,security-and-quality | high | rust/ql/src/queries/security/CWE-327/WeakSensitiveDataHashing.ql#L8
+swift/sql-injection | Database query built from user-controlled sources | [89] tag | swift | code-scanning,security-extended,security-and-quality | high | swift/ql/src/queries/Security/CWE-089/SqlInjection.ql#L8

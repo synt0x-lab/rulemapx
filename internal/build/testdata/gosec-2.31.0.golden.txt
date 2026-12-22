@@ -1,0 +1,69 @@
+gosec 2.31.0
+records 63, with a CWE 63
+configuration default: 63
+source tool gosec 2.31.0 Apache-2.0 v2.31.0 3e309094c05c469c5b2b2c6c07a8514f24a639f0
+sha256 of all lines 640f5b8c20eb96d621823097b35c0593bd7a1eccf900dd4df587afb68d5ac763
+
+G101 | Look for hardcoded credentials | [798] map | go | default |  | rules/rulelist.go#L67
+G102 | Bind to all interfaces | [200] map | go | default |  | rules/rulelist.go#L68
+G103 | Audit the use of unsafe block | [242] map | go | default |  | rules/rulelist.go#L69
+G104 | Audit errors not checked | [703] map | go | default |  | rules/rulelist.go#L70
+G106 | Audit the use of ssh.InsecureIgnoreHostKey function | [322] map | go | default |  | rules/rulelist.go#L71
+G107 | Url provided to HTTP request as taint input | [88] map | go | default |  | rules/rulelist.go#L72
+G108 | Profiling endpoint is automatically exposed | [200] map | go | default |  | rules/rulelist.go#L73
+G109 | Converting strconv.Atoi result to int32/int16 | [190] map | go | default |  | rules/rulelist.go#L74
+G110 | Detect io.Copy instead of io.CopyN when decompression | [409] map | go | default |  | rules/rulelist.go#L75
+G111 | Detect http.Dir('/') as a potential risk | [22] map | go | default |  | rules/rulelist.go#L76
+G112 | Detect ReadHeaderTimeout not configured as a potential risk | [400] map | go | default |  | rules/rulelist.go#L77
+G113 | HTTP request smuggling via conflicting headers or bare LF in body parsing | [444] map | go | default |  | analyzers/analyzerslist.go#L151
+G114 | Use of net/http serve function that has no support for setting timeouts | [676] map | go | default |  | rules/rulelist.go#L78
+G115 | Type conversion which leads to integer overflow | [190] map | go | default |  | analyzers/analyzerslist.go#L152
+G116 | Detect Trojan Source attacks using bidirectional Unicode characters | [838] map | go | default |  | rules/rulelist.go#L79
+G117 | Potential exposure of secrets via JSON/YAML/XML/TOML marshaling | [499] map | go | default |  | rules/rulelist.go#L80
+G118 | Context propagation failure leading to goroutine/resource leaks | [400] map | go | default |  | analyzers/analyzerslist.go#L153
+G119 | Unsafe redirect policy may propagate sensitive headers | [200] map | go | default |  | analyzers/analyzerslist.go#L154
+G120 | Unbounded form parsing in HTTP handlers can cause memory exhaustion | [400] map | go | default |  | analyzers/analyzerslist.go#L155
+G121 | Unsafe CrossOriginProtection bypass patterns | [346] map | go | default |  | analyzers/analyzerslist.go#L156
+G122 | Filesystem TOCTOU race risk in filepath.Walk/WalkDir callbacks | [367] map | go | default |  | analyzers/analyzerslist.go#L157
+G123 | TLS resumption may bypass VerifyPeerCertificate when VerifyConnection is unset | [295] map | go | default |  | analyzers/analyzerslist.go#L158
+G124 | Insecure HTTP cookie configuration missing Secure, HttpOnly, or SameSite attributes | [614] map | go | default |  | analyzers/analyzerslist.go#L159
+G125 | Detect unescaped elements in url.JoinPath calls | [22] map | go | default |  | rules/rulelist.go#L81
+G201 | SQL query construction using format string | [89] map | go | default |  | rules/rulelist.go#L84
+G202 | SQL query construction using string concatenation | [89] map | go | default |  | rules/rulelist.go#L85
+G203 | Use of unescaped data in HTML templates | [79] map | go | default |  | rules/rulelist.go#L86
+G204 | Audit use of command execution | [78] map | go | default |  | rules/rulelist.go#L87
+G301 | Poor file permissions used when creating a directory | [276] map | go | default |  | rules/rulelist.go#L90
+G302 | Poor file permissions used when creation file or using chmod | [276] map | go | default |  | rules/rulelist.go#L91
+G303 | Creating tempfile using a predictable path | [377] map | go | default |  | rules/rulelist.go#L92
+G304 | File path provided as taint input | [22] map | go | default |  | rules/rulelist.go#L93
+G305 | File path traversal when extracting zip archive | [22] map | go | default |  | rules/rulelist.go#L94
+G306 | Poor file permissions used when writing to a file | [276] map | go | default |  | rules/rulelist.go#L95
+G307 | Poor file permissions used when creating a file with os.Create | [276] map | go | default |  | rules/rulelist.go#L96
+G401 | Detect the usage of MD5 or SHA1 | [328] map | go | default |  | rules/rulelist.go#L99
+G402 | Look for bad TLS connection settings | [295] map | go | default |  | rules/rulelist.go#L100
+G403 | Ensure minimum RSA key length of 2048 bits | [310] map | go | default |  | rules/rulelist.go#L101
+G404 | Insecure random number source (rand) | [338] map | go | default |  | rules/rulelist.go#L102
+G405 | Detect the usage of DES or RC4 | [327] map | go | default |  | rules/rulelist.go#L103
+G406 | Detect the usage of deprecated MD4 or RIPEMD160 | [328] map | go | default |  | rules/rulelist.go#L104
+G407 | Use of hardcoded IV/nonce for encryption | [1204] map | go | default |  | analyzers/analyzerslist.go#L161
+G408 | Stateful misuse of ssh.PublicKeyCallback leading to auth bypass | [287] map | go | default |  | analyzers/analyzerslist.go#L162
+G409 | Comparison of an HMAC digest is not constant-time | [208] map | go | default |  | analyzers/analyzerslist.go#L163
+G501 | Import blocklist: crypto/md5 | [327] map | go | default |  | rules/rulelist.go#L107
+G502 | Import blocklist: crypto/des | [327] map | go | default |  | rules/rulelist.go#L108
+G503 | Import blocklist: crypto/rc4 | [327] map | go | default |  | rules/rulelist.go#L109
+G504 | Import blocklist: net/http/cgi | [327] map | go | default |  | rules/rulelist.go#L110
+G505 | Import blocklist: crypto/sha1 | [327] map | go | default |  | rules/rulelist.go#L111
+G506 | Import blocklist: golang.org/x/crypto/md4 | [327] map | go | default |  | rules/rulelist.go#L112
+G507 | Import blocklist: golang.org/x/crypto/ripemd160 | [327] map | go | default |  | rules/rulelist.go#L113
+G601 | Implicit memory aliasing in RangeStmt | [118] map | go | default |  | rules/rulelist.go#L116
+G602 | Possible slice bounds out of range | [118] map | go | default |  | analyzers/analyzerslist.go#L160
+G701 | SQL injection via taint analysis | [89] map | go | default |  | analyzers/analyzerslist.go#L164
+G702 | Command injection via taint analysis | [78] map | go | default |  | analyzers/analyzerslist.go#L165
+G703 | Path traversal via taint analysis | [22] map | go | default |  | analyzers/analyzerslist.go#L166
+G704 | SSRF via taint analysis | [918] map | go | default |  | analyzers/analyzerslist.go#L167
+G705 | XSS via taint analysis | [79] map | go | default |  | analyzers/analyzerslist.go#L168
+G706 | Log injection via taint analysis | [117] map | go | default |  | analyzers/analyzerslist.go#L169
+G707 | SMTP command/header injection via taint analysis | [93] map | go | default |  | analyzers/analyzerslist.go#L170
+G708 | Server-side template injection via taint analysis | [94] map | go | default |  | analyzers/analyzerslist.go#L171
+G709 | Unsafe deserialization of untrusted data via taint analysis | [502] map | go | default |  | analyzers/analyzerslist.go#L172
+G710 | Open redirect via taint analysis | [601] map | go | default |  | analyzers/analyzerslist.go#L173

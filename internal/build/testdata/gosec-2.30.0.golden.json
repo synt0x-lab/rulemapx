@@ -1,0 +1,317 @@
+{
+  "schemaVersion": "1.3.0",
+  "datasetVersion": "0.0.0-golden",
+  "generatedAt": "2026-01-01T00:00:00Z",
+  "tools": [
+    {
+      "tool": "gosec",
+      "toolVersion": "2.30.0",
+      "defaultConfiguration": "default",
+      "configurations": [
+        {
+          "name": "default",
+          "gaps": []
+        }
+      ],
+      "sources": [
+        {
+          "name": "gosec",
+          "kind": "tool",
+          "version": "2.30.0",
+          "license": "Apache-2.0",
+          "repo": "https://github.com/securego/gosec",
+          "ref": "v2.30.0",
+          "commit": "5eb1d104ef85ff2c905c877eb600e8c1dee33a22"
+        }
+      ],
+      "recordCount": 62
+    }
+  ],
+  "cweCatalog": {
+    "cweVersion": "5.0",
+    "url": "https://cwe.mitre.org/data/xml/cwec_v5.0.xml.zip",
+    "sha256": "bcda44c9abf61ff977f50c3c6649eea5a97a7b0626b0396c2c3ec4bfb973a3dc",
+    "entries": [
+      {
+        "id": 22,
+        "kind": "weakness",
+        "status": "Stable",
+        "mappingUsage": "Allowed-with-Review"
+      },
+      {
+        "id": 78,
+        "kind": "weakness",
+        "status": "Stable",
+        "mappingUsage": "Allowed"
+      },
+      {
+        "id": 79,
+        "kind": "weakness",
+        "status": "Stable",
+        "mappingUsage": "Allowed"
+      },
+      {
+        "id": 88,
+        "kind": "weakness",
+        "status": "Draft",
+        "mappingUsage": "Allowed"
+      },
+      {
+        "id": 89,
+        "kind": "weakness",
+        "status": "Stable",
+        "mappingUsage": "Allowed"
+      },
+      {
+        "id": 93,
+        "kind": "weakness",
+        "status": "Draft",
+        "mappingUsage": "Allowed"
+      },
+      {
+        "id": 94,
+        "kind": "weakness",
+        "status": "Draft",
+        "mappingUsage": "Allowed-with-Review"
+      },
+      {
+        "id": 117,
+        "kind": "weakness",
+        "status": "Draft",
+        "mappingUsage": "Allowed"
+      },
+      {
+        "id": 118,
+        "kind": "weakness",
+        "status": "Incomplete",
+        "mappingUsage": "Discouraged"
+      },
+      {
+        "id": 190,
+        "kind": "weakness",
+        "status": "Stable",
+        "mappingUsage": "Allowed"
+      },
+      {
+        "id": 200,
+        "kind": "weakness",
+        "status": "Draft",
+        "mappingUsage": "Discouraged"
+      },
+      {
+        "id": 242,
+        "kind": "weakness",
+        "status": "Draft",
+        "mappingUsage": "Allowed"
+      },
+      {
+        "id": 276,
+        "kind": "weakness",
+        "status": "Draft",
+        "mappingUsage": "Allowed"
+      },
+      {
+        "id": 287,
+        "kind": "weakness",
+        "status": "Draft",
+        "mappingUsage": "Discouraged"
+      },
+      {
+        "id": 295,
+        "kind": "weakness",
+        "status": "Draft",
+        "mappingUsage": "Allowed"
+      },
+      {
+        "id": 310,
+        "kind": "category",
+        "status": "Draft",
+        "mappingUsage": "Prohibited"
+      },
+      {
+        "id": 322,
+        "kind": "weakness",
+        "status": "Draft",
+        "mappingUsage": "Allowed"
+      },
+      {
+        "id": 327,
+        "kind": "weakness",
+        "status": "Draft",
+        "mappingUsage": "Allowed-with-Review"
+      },
+      {
+        "id": 328,
+        "kind": "weakness",
+        "status": "Draft",
+        "mappingUsage": "Allowed"
+      },
+      {
+        "id": 338,
+        "kind": "weakness",
+        "status": "Draft",
+        "mappingUsage": "Allowed"
+      },
+      {
+        "id": 346,
+        "kind": "weakness",
+        "status": "Draft",
+        "mappingUsage": "Allowed-with-Review"
+      },
+      {
+        "id": 367,
+        "kind": "weakness",
+        "status": "Incomplete",
+        "mappingUsage": "Allowed"
+      },
+      {
+        "id": 377,
+        "kind": "weakness",
+        "status": "Deprecated",
+        "mappingUsage": "Prohibited"
+      },
+      {
+        "id": 400,
+        "kind": "weakness",
+        "status": "Draft",
+        "mappingUsage": "Discouraged"
+      },
+      {
+        "id": 409,
+        "kind": "weakness",
+        "status": "Incomplete",
+        "mappingUsage": "Allowed"
+      },
+      {
+        "id": 444,
+        "kind": "weakness",
+        "status": "Incomplete",
+        "mappingUsage": "Allowed"
+      },
+      {
+        "id": 499,
+        "kind": "weakness",
+        "status": "Draft",
+        "mappingUsage": "Allowed"
+      },
+      {
+        "id": 502,
+        "kind": "weakness",
+        "status": "Draft",
+        "mappingUsage": "Allowed"
+      },
+      {
+        "id": 601,
+        "kind": "weakness",
+        "status": "Draft",
+        "mappingUsage": "Allowed"
+      },
+      {
+        "id": 614,
+        "kind": "weakness",
+        "status": "Draft",
+        "mappingUsage": "Allowed"
+      },
+      {
+        "id": 676,
+        "kind": "weakness",
+        "status": "Draft",
+        "mappingUsage": "Allowed"
+      },
+      {
+        "id": 703,
+        "kind": "weakness",
+        "status": "Incomplete",
+        "mappingUsage": "Discouraged"
+      },
+      {
+        "id": 798,
+        "kind": "weakness",
+        "status": "Draft",
+        "mappingUsage": "Allowed-with-Review"
+      },
+      {
+        "id": 838,
+        "kind": "weakness",
+        "status": "Incomplete",
+        "mappingUsage": "Allowed"
+      },
+      {
+        "id": 918,
+        "kind": "weakness",
+        "status": "Incomplete",
+        "mappingUsage": "Allowed"
+      },
+      {
+        "id": 1204,
+        "kind": "weakness",
+        "status": "Incomplete",
+        "mappingUsage": "Allowed"
+      }
+    ]
+  },
+  "records": [
+    {"id":"gosec:G101","tool":"gosec","toolVersion":"2.30.0","ruleId":"G101","ruleName":"Look for hardcoded credentials","languages":["go"],"cwe":[798],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L67"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G102","tool":"gosec","toolVersion":"2.30.0","ruleId":"G102","ruleName":"Bind to all interfaces","languages":["go"],"cwe":[200],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L68"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G103","tool":"gosec","toolVersion":"2.30.0","ruleId":"G103","ruleName":"Audit the use of unsafe block","languages":["go"],"cwe":[242],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L69"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G104","tool":"gosec","toolVersion":"2.30.0","ruleId":"G104","ruleName":"Audit errors not checked","languages":["go"],"cwe":[703],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L70"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G106","tool":"gosec","toolVersion":"2.30.0","ruleId":"G106","ruleName":"Audit the use of ssh.InsecureIgnoreHostKey function","languages":["go"],"cwe":[322],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L71"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G107","tool":"gosec","toolVersion":"2.30.0","ruleId":"G107","ruleName":"Url provided to HTTP request as taint input","languages":["go"],"cwe":[88],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L72"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G108","tool":"gosec","toolVersion":"2.30.0","ruleId":"G108","ruleName":"Profiling endpoint is automatically exposed","languages":["go"],"cwe":[200],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L73"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G109","tool":"gosec","toolVersion":"2.30.0","ruleId":"G109","ruleName":"Converting strconv.Atoi result to int32/int16","languages":["go"],"cwe":[190],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L74"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G110","tool":"gosec","toolVersion":"2.30.0","ruleId":"G110","ruleName":"Detect io.Copy instead of io.CopyN when decompression","languages":["go"],"cwe":[409],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L75"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G111","tool":"gosec","toolVersion":"2.30.0","ruleId":"G111","ruleName":"Detect http.Dir('/') as a potential risk","languages":["go"],"cwe":[22],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L76"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G112","tool":"gosec","toolVersion":"2.30.0","ruleId":"G112","ruleName":"Detect ReadHeaderTimeout not configured as a potential risk","languages":["go"],"cwe":[400],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L77"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G113","tool":"gosec","toolVersion":"2.30.0","ruleId":"G113","ruleName":"HTTP request smuggling via conflicting headers or bare LF in body parsing","languages":["go"],"cwe":[444],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"analyzers/analyzerslist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/analyzers/analyzerslist.go#L151"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G114","tool":"gosec","toolVersion":"2.30.0","ruleId":"G114","ruleName":"Use of net/http serve function that has no support for setting timeouts","languages":["go"],"cwe":[676],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L78"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G115","tool":"gosec","toolVersion":"2.30.0","ruleId":"G115","ruleName":"Type conversion which leads to integer overflow","languages":["go"],"cwe":[190],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"analyzers/analyzerslist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/analyzers/analyzerslist.go#L152"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G116","tool":"gosec","toolVersion":"2.30.0","ruleId":"G116","ruleName":"Detect Trojan Source attacks using bidirectional Unicode characters","languages":["go"],"cwe":[838],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[{"code":"cwe-not-emitted","cwe":838,"detail":"ruleToCWE maps G116 to CWE-838, but gosec's weakness list lacks it, so findings are reported without a CWE.","evidence":["https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/issue/issue.go#L76","https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/cwe/data.go#L20"]}],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L79"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G117","tool":"gosec","toolVersion":"2.30.0","ruleId":"G117","ruleName":"Potential exposure of secrets via JSON/YAML/XML/TOML marshaling","languages":["go"],"cwe":[499],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L80"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G118","tool":"gosec","toolVersion":"2.30.0","ruleId":"G118","ruleName":"Context propagation failure leading to goroutine/resource leaks","languages":["go"],"cwe":[400],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"analyzers/analyzerslist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/analyzers/analyzerslist.go#L153"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G119","tool":"gosec","toolVersion":"2.30.0","ruleId":"G119","ruleName":"Unsafe redirect policy may propagate sensitive headers","languages":["go"],"cwe":[200],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"analyzers/analyzerslist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/analyzers/analyzerslist.go#L154"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G120","tool":"gosec","toolVersion":"2.30.0","ruleId":"G120","ruleName":"Unbounded form parsing in HTTP handlers can cause memory exhaustion","languages":["go"],"cwe":[400],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"analyzers/analyzerslist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/analyzers/analyzerslist.go#L155"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G121","tool":"gosec","toolVersion":"2.30.0","ruleId":"G121","ruleName":"Unsafe CrossOriginProtection bypass patterns","languages":["go"],"cwe":[346],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[{"code":"cwe-not-emitted","cwe":346,"detail":"ruleToCWE maps G121 to CWE-346, but gosec's weakness list lacks it, so findings are reported without a CWE.","evidence":["https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/issue/issue.go#L81","https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/cwe/data.go#L20"]}],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"analyzers/analyzerslist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/analyzers/analyzerslist.go#L156"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G122","tool":"gosec","toolVersion":"2.30.0","ruleId":"G122","ruleName":"Filesystem TOCTOU race risk in filepath.Walk/WalkDir callbacks","languages":["go"],"cwe":[367],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"analyzers/analyzerslist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/analyzers/analyzerslist.go#L157"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G123","tool":"gosec","toolVersion":"2.30.0","ruleId":"G123","ruleName":"TLS resumption may bypass VerifyPeerCertificate when VerifyConnection is unset","languages":["go"],"cwe":[295],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"analyzers/analyzerslist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/analyzers/analyzerslist.go#L158"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G124","tool":"gosec","toolVersion":"2.30.0","ruleId":"G124","ruleName":"Insecure HTTP cookie configuration missing Secure, HttpOnly, or SameSite attributes","languages":["go"],"cwe":[614],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"analyzers/analyzerslist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/analyzers/analyzerslist.go#L159"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G125","tool":"gosec","toolVersion":"2.30.0","ruleId":"G125","ruleName":"Detect unescaped elements in url.JoinPath calls","languages":["go"],"cwe":[22],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L81"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G201","tool":"gosec","toolVersion":"2.30.0","ruleId":"G201","ruleName":"SQL query construction using format string","languages":["go"],"cwe":[89],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L84"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G202","tool":"gosec","toolVersion":"2.30.0","ruleId":"G202","ruleName":"SQL query construction using string concatenation","languages":["go"],"cwe":[89],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L85"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G203","tool":"gosec","toolVersion":"2.30.0","ruleId":"G203","ruleName":"Use of unescaped data in HTML templates","languages":["go"],"cwe":[79],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L86"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G204","tool":"gosec","toolVersion":"2.30.0","ruleId":"G204","ruleName":"Audit use of command execution","languages":["go"],"cwe":[78],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L87"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G301","tool":"gosec","toolVersion":"2.30.0","ruleId":"G301","ruleName":"Poor file permissions used when creating a directory","languages":["go"],"cwe":[276],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L90"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G302","tool":"gosec","toolVersion":"2.30.0","ruleId":"G302","ruleName":"Poor file permissions used when creation file or using chmod","languages":["go"],"cwe":[276],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L91"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G303","tool":"gosec","toolVersion":"2.30.0","ruleId":"G303","ruleName":"Creating tempfile using a predictable path","languages":["go"],"cwe":[377],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L92"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G304","tool":"gosec","toolVersion":"2.30.0","ruleId":"G304","ruleName":"File path provided as taint input","languages":["go"],"cwe":[22],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L93"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G305","tool":"gosec","toolVersion":"2.30.0","ruleId":"G305","ruleName":"File path traversal when extracting zip archive","languages":["go"],"cwe":[22],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L94"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G306","tool":"gosec","toolVersion":"2.30.0","ruleId":"G306","ruleName":"Poor file permissions used when writing to a file","languages":["go"],"cwe":[276],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L95"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G307","tool":"gosec","toolVersion":"2.30.0","ruleId":"G307","ruleName":"Poor file permissions used when creating a file with os.Create","languages":["go"],"cwe":[276],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L96"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G401","tool":"gosec","toolVersion":"2.30.0","ruleId":"G401","ruleName":"Detect the usage of MD5 or SHA1","languages":["go"],"cwe":[328],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L99"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G402","tool":"gosec","toolVersion":"2.30.0","ruleId":"G402","ruleName":"Look for bad TLS connection settings","languages":["go"],"cwe":[295],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L100"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G403","tool":"gosec","toolVersion":"2.30.0","ruleId":"G403","ruleName":"Ensure minimum RSA key length of 2048 bits","languages":["go"],"cwe":[310],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L101"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G404","tool":"gosec","toolVersion":"2.30.0","ruleId":"G404","ruleName":"Insecure random number source (rand)","languages":["go"],"cwe":[338],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L102"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G405","tool":"gosec","toolVersion":"2.30.0","ruleId":"G405","ruleName":"Detect the usage of DES or RC4","languages":["go"],"cwe":[327],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L103"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G406","tool":"gosec","toolVersion":"2.30.0","ruleId":"G406","ruleName":"Detect the usage of deprecated MD4 or RIPEMD160","languages":["go"],"cwe":[328],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L104"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G407","tool":"gosec","toolVersion":"2.30.0","ruleId":"G407","ruleName":"Use of hardcoded IV/nonce for encryption","languages":["go"],"cwe":[1204],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"analyzers/analyzerslist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/analyzers/analyzerslist.go#L161"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G408","tool":"gosec","toolVersion":"2.30.0","ruleId":"G408","ruleName":"Stateful misuse of ssh.PublicKeyCallback leading to auth bypass","languages":["go"],"cwe":[287],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"analyzers/analyzerslist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/analyzers/analyzerslist.go#L162"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G501","tool":"gosec","toolVersion":"2.30.0","ruleId":"G501","ruleName":"Import blocklist: crypto/md5","languages":["go"],"cwe":[327],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L107"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G502","tool":"gosec","toolVersion":"2.30.0","ruleId":"G502","ruleName":"Import blocklist: crypto/des","languages":["go"],"cwe":[327],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L108"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G503","tool":"gosec","toolVersion":"2.30.0","ruleId":"G503","ruleName":"Import blocklist: crypto/rc4","languages":["go"],"cwe":[327],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L109"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G504","tool":"gosec","toolVersion":"2.30.0","ruleId":"G504","ruleName":"Import blocklist: net/http/cgi","languages":["go"],"cwe":[327],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L110"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G505","tool":"gosec","toolVersion":"2.30.0","ruleId":"G505","ruleName":"Import blocklist: crypto/sha1","languages":["go"],"cwe":[327],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L111"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G506","tool":"gosec","toolVersion":"2.30.0","ruleId":"G506","ruleName":"Import blocklist: golang.org/x/crypto/md4","languages":["go"],"cwe":[327],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L112"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G507","tool":"gosec","toolVersion":"2.30.0","ruleId":"G507","ruleName":"Import blocklist: golang.org/x/crypto/ripemd160","languages":["go"],"cwe":[327],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L113"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G601","tool":"gosec","toolVersion":"2.30.0","ruleId":"G601","ruleName":"Implicit memory aliasing in RangeStmt","languages":["go"],"cwe":[118],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"rules/rulelist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/rules/rulelist.go#L116"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G602","tool":"gosec","toolVersion":"2.30.0","ruleId":"G602","ruleName":"Possible slice bounds out of range","languages":["go"],"cwe":[118],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"analyzers/analyzerslist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/analyzers/analyzerslist.go#L160"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G701","tool":"gosec","toolVersion":"2.30.0","ruleId":"G701","ruleName":"SQL injection via taint analysis","languages":["go"],"cwe":[89],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"analyzers/analyzerslist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/analyzers/analyzerslist.go#L163"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G702","tool":"gosec","toolVersion":"2.30.0","ruleId":"G702","ruleName":"Command injection via taint analysis","languages":["go"],"cwe":[78],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"analyzers/analyzerslist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/analyzers/analyzerslist.go#L164"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G703","tool":"gosec","toolVersion":"2.30.0","ruleId":"G703","ruleName":"Path traversal via taint analysis","languages":["go"],"cwe":[22],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"analyzers/analyzerslist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/analyzers/analyzerslist.go#L165"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G704","tool":"gosec","toolVersion":"2.30.0","ruleId":"G704","ruleName":"SSRF via taint analysis","languages":["go"],"cwe":[918],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"analyzers/analyzerslist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/analyzers/analyzerslist.go#L166"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G705","tool":"gosec","toolVersion":"2.30.0","ruleId":"G705","ruleName":"XSS via taint analysis","languages":["go"],"cwe":[79],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"analyzers/analyzerslist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/analyzers/analyzerslist.go#L167"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G706","tool":"gosec","toolVersion":"2.30.0","ruleId":"G706","ruleName":"Log injection via taint analysis","languages":["go"],"cwe":[117],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"analyzers/analyzerslist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/analyzers/analyzerslist.go#L168"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G707","tool":"gosec","toolVersion":"2.30.0","ruleId":"G707","ruleName":"SMTP command/header injection via taint analysis","languages":["go"],"cwe":[93],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"analyzers/analyzerslist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/analyzers/analyzerslist.go#L169"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G708","tool":"gosec","toolVersion":"2.30.0","ruleId":"G708","ruleName":"Server-side template injection via taint analysis","languages":["go"],"cwe":[94],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"analyzers/analyzerslist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/analyzers/analyzerslist.go#L170"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G709","tool":"gosec","toolVersion":"2.30.0","ruleId":"G709","ruleName":"Unsafe deserialization of untrusted data via taint analysis","languages":["go"],"cwe":[502],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"analyzers/analyzerslist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/analyzers/analyzerslist.go#L171"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"},
+    {"id":"gosec:G710","tool":"gosec","toolVersion":"2.30.0","ruleId":"G710","ruleName":"Open redirect via taint analysis","languages":["go"],"cwe":[601],"cweOrigin":"map","configurations":[{"name":"default","included":true}],"maturity":null,"anomalies":[{"code":"cwe-not-emitted","cwe":601,"detail":"ruleToCWE maps G710 to CWE-601, but gosec's weakness list lacks it, so findings are reported without a CWE.","evidence":["https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/issue/issue.go#L120","https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/cwe/data.go#L20"]}],"source":{"repo":"https://github.com/securego/gosec","ref":"v2.30.0","commit":"5eb1d104ef85ff2c905c877eb600e8c1dee33a22","path":"analyzers/analyzerslist.go","url":"https://github.com/securego/gosec/blob/5eb1d104ef85ff2c905c877eb600e8c1dee33a22/analyzers/analyzerslist.go#L172"},"extractedAt":"2026-12-21T21:35:24Z","adapterVersion":"1"}
+  ]
+}

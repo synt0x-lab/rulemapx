@@ -1,0 +1,735 @@
+nuclei 10.5.4
+records 14426, with a CWE 7682
+configuration default: 11731
+configuration headless: 11760
+configuration code: 13478
+configuration dast: 54
+configuration self-contained: 12676
+configuration global-matchers: 11734
+configuration file: 12179
+source tool nuclei-templates 10.5.4 MIT v10.5.4 e7a2f7f0267cc447568b0463bf398a85685e6793
+source tool nuclei 3.11.1 MIT v3.11.1 a8c88feb4a1c8e961b7902534ce3af97e9d524a4
+sha256 of all lines 298611d6756fdf690b75a018771e50cec5f88aff2471b1dfad26abab1e81c36e
+
+1001mem | 1001mem User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/1001mem.yaml#L1
+404-to-301-xss | WordPress 404 to 301 Log Manager <3.1.2 - Cross-Site Scripting | [80] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/wordpress/404-to-301-xss.yaml#L1
+CNVD-2020-63964 | jshERP - Information Disclosure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/cnvd/2020/CNVD-2020-63964.yaml#L1
+CNVD-2022-43245 | Weaver OA XmlRpcServlet - Arbitary File Read | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/cnvd/2022/CNVD-2022-43245.yaml#L1
+CVE-2004-1602 | ProFTPD 1.2.x - Username Enumeration via Timing Attack | [203] field |  | default,headless,code,self-contained,global-matchers,file |  | network/cves/2004/CVE-2004-1602.yaml#L1
+CVE-2007-4556 | OpenSymphony XWork/Apache Struts2 - Remote Code Execution | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2007/CVE-2007-4556.yaml#L1
+CVE-2009-0347 | Autonomy Ultraseek - Open Redirect | [59] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2009/CVE-2009-0347.yaml#L1
+CVE-2010-0696 | Joomla! Component Jw_allVideos - Arbitrary File Retrieval | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2010/CVE-2010-0696.yaml#L1
+CVE-2010-1313 | Joomla! Component Saber Cart 1.0.0.12 - Local File Inclusion | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2010/CVE-2010-1313.yaml#L1
+CVE-2010-1491 | Joomla! Component MMS Blog 2.3.0 - Local File Inclusion | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2010/CVE-2010-1491.yaml#L1
+CVE-2010-1717 | Joomla! Component iF surfALERT 1.2 - Local File Inclusion | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2010/CVE-2010-1717.yaml#L1
+CVE-2010-1982 | Joomla! Component JA Voice 2.0 - Local File Inclusion | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2010/CVE-2010-1982.yaml#L1
+CVE-2010-2918 | Joomla! Component Visites 1.1 - MosConfig_absolute_path Remote File Inclusion | [94] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2010/CVE-2010-2918.yaml#L1
+CVE-2011-2744 | Chyrp 2.x - Local File Inclusion | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2011/CVE-2011-2744.yaml#L1
+CVE-2012-0901 | YouSayToo auto-publishing 1.0 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2012/CVE-2012-0901.yaml#L1
+CVE-2012-4940 | Axigen Mail Server Filename Directory Traversal | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2012/CVE-2012-4940.yaml#L1
+CVE-2013-7285 | XStream <1.4.6/1.4.10 - Remote Code Execution | [78] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2013/CVE-2013-7285.yaml#L1
+CVE-2014-4535 | Import Legacy Media <= 0.1 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2014/CVE-2014-4535.yaml#L1
+CVE-2014-8676 | Simple Online Planning Tool <1.3.2 - Local File Inclusion | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2014/CVE-2014-8676.yaml#L1
+CVE-2015-1000012 | WordPress MyPixs <=0.3 - Local File Inclusion | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2015/CVE-2015-1000012.yaml#L1
+CVE-2015-3224 | Ruby on Rails Web Console - Remote Code Execution | [284] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2015/CVE-2015-3224.yaml#L1
+CVE-2015-5469 | WordPress MDC YouTube Downloader 2.1.0 - Local File Inclusion | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2015/CVE-2015-5469.yaml#L1
+CVE-2015-9312 | NewStatPress <=1.0.4 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2015/CVE-2015-9312.yaml#L1
+CVE-2016-1000137 | WordPress Hero Maps Pro 2.1.0 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2016/CVE-2016-1000137.yaml#L1
+CVE-2016-10940 | WordPress zm-gallery plugin 1.0 SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2016/CVE-2016-10940.yaml#L1
+CVE-2016-4975 | Apache mod_userdir CRLF injection | [93] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2016/CVE-2016-4975.yaml#L1
+CVE-2017-1000163 | Phoenix Framework - Open Redirect | [601] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2017/CVE-2017-1000163.yaml#L1
+CVE-2017-12583 | DokuWiki - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2017/CVE-2017-12583.yaml#L1
+CVE-2017-15363 | Luracast Restler 3.0.1 via TYPO3 Restler 1.7.1 - Local File Inclusion | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2017/CVE-2017-15363.yaml#L1
+CVE-2017-18487 | AdPush < 1.44 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2017/CVE-2017-18487.yaml#L1
+CVE-2017-18537 | Visitors Online by BestWebSoft < 1.0.0 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2017/CVE-2017-18537.yaml#L1
+CVE-2017-3881 | Cisco IOS 12.2(55)SE11 - Remote Code Execution | [20] field |  | default,headless,code,self-contained,global-matchers,file |  | network/cves/2017/CVE-2017-3881.yaml#L1
+CVE-2017-7921 | Hikvision - Authentication Bypass | [287] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2017/CVE-2017-7921.yaml#L1
+CVE-2018-1000129 | Jolokia 1.3.7 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2018/CVE-2018-1000129.yaml#L1
+CVE-2018-10738 | NagiosXI <= 5.4.12 menuaccess.php - SQL injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2018/CVE-2018-10738.yaml#L1
+CVE-2018-1207 | Dell iDRAC7/8 Devices - Remote Code Injection | [94] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2018/CVE-2018-1207.yaml#L1
+CVE-2018-14474 | Orange Forum 1.4.0 - Open Redirect | [601] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2018/CVE-2018-14474.yaml#L1
+CVE-2018-16167 | LogonTracer <=1.2.0 - Remote Command Injection | [78] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2018/CVE-2018-16167.yaml#L1
+CVE-2018-17422 | DotCMS < 5.0.2 - Open Redirect | [601] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2018/CVE-2018-17422.yaml#L1
+CVE-2018-19326 | Zyxel VMG1312-B10D 5.13AAXA.8 - Local File Inclusion | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2018/CVE-2018-19326.yaml#L1
+CVE-2018-20463 | WordPress JSmol2WP <=1.07 - Local File Inclusion | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2018/CVE-2018-20463.yaml#L1
+CVE-2018-5233 | Grav CMS <1.3.0 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2018/CVE-2018-5233.yaml#L1
+CVE-2018-7490 | uWSGI PHP Plugin Local File Inclusion | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2018/CVE-2018-7490.yaml#L1
+CVE-2018-9161 | PrismaWEB - Credentials Disclosure | [798] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2018/CVE-2018-9161.yaml#L1
+CVE-2019-10475 | Jenkins build-metrics 1.3 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2019/CVE-2019-10475.yaml#L1
+CVE-2019-12583 | Zyxel ZyWall UAG/USG - Account Creation Access | [425] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2019/CVE-2019-12583.yaml#L1
+CVE-2019-14251 | T24 Web Server - Local File Inclusion | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2019/CVE-2019-14251.yaml#L1
+CVE-2019-15829 | Gallery Photoblocks < 1.1.43 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2019/CVE-2019-15829.yaml#L1
+CVE-2019-16997 | Metinfo 7.0.0 beta - SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2019/CVE-2019-16997.yaml#L1
+CVE-2019-18371 | Xiaomi Mi WiFi R3G Routers - Local file Inclusion | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2019/CVE-2019-18371.yaml#L1
+CVE-2019-19908 | phpMyChat-Plus 1.98 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2019/CVE-2019-19908.yaml#L1
+CVE-2019-2767 | Oracle Business Intelligence Publisher - XML External Entity Injection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2019/CVE-2019-2767.yaml#L1
+CVE-2019-6112 | WordPress Sell Media 2.4.1 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2019/CVE-2019-6112.yaml#L1
+CVE-2019-7481 | SonicWall SRA 4600 VPN - SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2019/CVE-2019-7481.yaml#L1
+CVE-2019-9670 | Synacor Zimbra Collaboration <8.7.11p10 - XML External Entity Injection | [611] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2019/CVE-2019-9670.yaml#L1
+CVE-2020-10204 | Sonatype Nexus Repository Manager 3 - Remote Code Execution | [20] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2020/CVE-2020-10204.yaml#L1
+CVE-2020-11530 | WordPress Chop Slider 3 - Blind SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2020/CVE-2020-11530.yaml#L1
+CVE-2020-12256 | rConfig 3.9.4 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2020/CVE-2020-12256.yaml#L1
+CVE-2020-13700 | WordPress acf-to-rest-api <=3.1.0 - Insecure Direct Object Reference | [639] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2020/CVE-2020-13700.yaml#L1
+CVE-2020-14883 | Oracle Fusion Middleware WebLogic Server Administration Console - Remote Code Execution | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2020/CVE-2020-14883.yaml#L1
+CVE-2020-17453 | WSO2 Carbon Management Console <=5.10 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2020/CVE-2020-17453.yaml#L1
+CVE-2020-19625 | Gridx 1.3 - Remote Code Execution | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2020/CVE-2020-19625.yaml#L1
+CVE-2020-23517 | Aryanic HighMail (High CMS) - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2020/CVE-2020-23517.yaml#L1
+CVE-2020-24903 | Cute Editor for ASP.NET 6.4 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2020/CVE-2020-24903.yaml#L1
+CVE-2020-26836 | SAP Solution Manager - Open Redirect | [601] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2020/CVE-2020-26836.yaml#L1
+CVE-2020-28351 | Mitel ShoreTel 19.46.1802.0 Devices - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2020/CVE-2020-28351.yaml#L1
+CVE-2020-35234 | SMTP WP Plugin Directory Listing | [532] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2020/CVE-2020-35234.yaml#L1
+CVE-2020-36112 | CSE Bookstore 1.0 - SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2020/CVE-2020-36112.yaml#L1
+CVE-2020-4463 | IBM Maximo Asset Management Information Disclosure - XML External Entity Injection | [611] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2020/CVE-2020-4463.yaml#L1
+CVE-2020-6308 | SAP BusinessObjects Business Intelligence Platform - Blind Server-Side Request Forgery | [918] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2020/CVE-2020-6308.yaml#L1
+CVE-2020-8515 | DrayTek - Remote Code Execution | [78] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2020/CVE-2020-8515.yaml#L1
+CVE-2020-9365 | Pure-FTPd 1.0.24 - Security Vulnerability | []  |  | default,headless,code,self-contained,global-matchers,file |  | network/cves/2020/CVE-2020-9365.yaml#L1
+CVE-2021-20091 | Buffalo WSR-2533DHPL2 - Configuration File Injection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-20091.yaml#L1
+CVE-2021-21345 | XStream < 1.4.16 - Remote Code Execution | [78 502] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-21345.yaml#L1
+CVE-2021-21985 | VMware vSphere Client (HTML5) - Remote Code Execution | [20] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-21985.yaml#L1
+CVE-2021-23394 | elFinder < 2.1.58 - Remote Code Execution | [434] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-23394.yaml#L1
+CVE-2021-24235 | WordPress Goto Tour & Travel Theme <2.0 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-24235.yaml#L1
+CVE-2021-24335 | WordPress Car Repair Services & Auto Mechanic Theme <4.0 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-24335.yaml#L1
+CVE-2021-24495 | Wordpress Marmoset Viewer <1.9.3 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-24495.yaml#L1
+CVE-2021-24838 | WordPress AnyComment <0.3.5 - Open Redirect | [601] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-24838.yaml#L1
+CVE-2021-24979 | Paid Memberships Pro < 2.6.6 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-24979.yaml#L1
+CVE-2021-25082 | WordPress Popup Builder < 4.0.7 - Remote Code Execution | [98] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-25082.yaml#L1
+CVE-2021-26084 | Confluence Server - Remote Code Execution | [917] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-26084.yaml#L1
+CVE-2021-27315 | Doctor Appointment System 1.0 - SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-27315.yaml#L1
+CVE-2021-28150 | Hongdian H8922 3.0.5 - Information Disclosure | [425] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-28150.yaml#L1
+CVE-2021-29625 | Adminer <=4.8.0 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-29625.yaml#L1
+CVE-2021-3122 | NCR Command Center Agent 16.3 - Remote Command Execution | [78] field |  | default,headless,code,self-contained,global-matchers,file |  | network/cves/2021/CVE-2021-3122.yaml#L1
+CVE-2021-3223 | Node RED Dashboard <2.26.2 - Local File Inclusion | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-3223.yaml#L1
+CVE-2021-33564 | Ruby Dragonfly <1.4.0 - Remote Code Execution | [88] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-33564.yaml#L1
+CVE-2021-34643 | WordPress Skaut Bazar <1.3.3 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-34643.yaml#L1
+CVE-2021-3654 | Nova noVNC - Open Redirect | [601] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-3654.yaml#L1
+CVE-2021-37598 | WP Cerber < 8.9.3 - Broken Access Control | [863] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-37598.yaml#L1
+CVE-2021-39226 | Grafana Snapshot - Authentication Bypass | [287] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-39226.yaml#L1
+CVE-2021-40655 | D-Link DIR-605 - Information Disclosure | [863] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-40655.yaml#L1
+CVE-2021-41266 | MinIO Operator Console Authentication Bypass | [306] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-41266.yaml#L1
+CVE-2021-4191 | GitLab GraphQL API User Enumeration | [287] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-4191.yaml#L1
+CVE-2021-43421 | Studio-42 elFinder <2.1.60 - Arbitrary File Upload | [434] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-43421.yaml#L1
+CVE-2021-4436 | 3DPrint Lite < 1.9.1.5 - Arbitrary File Upload | [434] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-4436.yaml#L1
+CVE-2021-45232 | Apache APISIX Dashboard <2.10.1 - API Unauthorized Access | [306] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-45232.yaml#L1
+CVE-2021-46371 | AntD Admin - Sensitive Information Disclosure | [306] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2021/CVE-2021-46371.yaml#L1
+CVE-2022-0188 | CMP WordPress < 4.0.19 - Broken Access Control | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-0188.yaml#L1
+CVE-2022-0415 | Gogs <0.12.6 - Remote Command Execution | [434 20] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-0415.yaml#L1
+CVE-2022-0599 | WordPress Mapping Multiple URLs Redirect Same Page <=5.8 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-0599.yaml#L1
+CVE-2022-0784 | WordPress Title Experiments Free <9.0.1 - SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-0784.yaml#L1
+CVE-2022-0948 | WordPress Order Listener for WooCommerce <3.2.2 - SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-0948.yaml#L1
+CVE-2022-1281 | Photo Gallery WordPress v1.6.3 - SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-1281.yaml#L1
+CVE-2022-1724 | WordPress Simple Membership <4.1.1 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-1724.yaml#L1
+CVE-2022-21661 | WordPress <5.8.3 - SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-21661.yaml#L1
+CVE-2022-23134 | Zabbix Setup Configuration Authentication Bypass | [287 284] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-23134.yaml#L1
+CVE-2022-24124 | Casdoor 1.13.0 - Unauthenticated SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-24124.yaml#L1
+CVE-2022-24819 | XWiki < 12.10.11, 13.4.4 & 13.9-rc-1 - Information Disclosure | [359] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-24819.yaml#L1
+CVE-2022-25369 | Dynamicweb 9.5.0 - 9.12.7 Unauthenticated Admin User Creation | [425] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-25369.yaml#L1
+CVE-2022-26263 | Yonyou U8 13.0 - Cross-Site Scripting | [79] field |  | headless |  | http/cves/2022/CVE-2022-26263.yaml#L1
+CVE-2022-27985 | Cuppa CMS v1.0 - SQL injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-27985.yaml#L1
+CVE-2022-29006 | Directory Management System 1.0 - SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-29006.yaml#L1
+CVE-2022-30047 | Mingsoft MCMS 5.2.7 - SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-30047.yaml#L1
+CVE-2022-31373 | SolarView Compact 6.00 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-31373.yaml#L1
+CVE-2022-31977 | Online Fire Reporting System v1.0 - SQL injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-31977.yaml#L1
+CVE-2022-32770 | WWBN AVideo 11.6 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-32770.yaml#L1
+CVE-2022-34328 | PMB 7.3.10 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-34328.yaml#L1
+CVE-2022-36446 | Webmin <1.997 - Authenticated Remote Code Execution | [116] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-36446.yaml#L1
+CVE-2022-38131 | RStudio Connect - Open Redirect | [601] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-38131.yaml#L1
+CVE-2022-3980 | Sophos Mobile managed on-premises - XML External Entity Injection | [611] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-3980.yaml#L1
+CVE-2022-40734 | Laravel Filemanager v2.5.1 - Local File Inclusion | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-40734.yaml#L1
+CVE-2022-42233 | Tenda 11N - Authentication Bypass | [287] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-42233.yaml#L1
+CVE-2022-43166 | Rukovoditel <= 3.2.1 - Cross Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-43166.yaml#L1
+CVE-2022-44946 | Rukovoditel <= 3.2.1 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-44946.yaml#L1
+CVE-2022-45933 | KubeView <=0.1.31 - Information Disclosure | [306] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-45933.yaml#L1
+CVE-2022-48166 | Wavlink WL-WN530HG4 M30HG4.V5030.201217 - Information Disclosure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2022/CVE-2022-48166.yaml#L1
+CVE-2023-0562 | Bank Locker Management System v1.0 - SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-0562.yaml#L1
+CVE-2023-1315 | osTicket < v1.16.6 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-1315.yaml#L1
+CVE-2023-2009 | Pretty Url <= 1.5.4 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-2009.yaml#L1
+CVE-2023-22515 | Atlassian Confluence - Privilege Escalation | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-22515.yaml#L1
+CVE-2023-2356 | Mlflow <2.3.0 - Local File Inclusion | [23] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-2356.yaml#L1
+CVE-2023-25280 | D-Link DIR820LA1_FW105B03 'ping_addr' - OS Command Injection | [78] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-25280.yaml#L1
+CVE-2023-27032 | PrestaShop AdvancedPopupCreator - SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-27032.yaml#L1
+CVE-2023-27640 | PrestaShop tshirtecommerce - Directory Traversal | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-27640.yaml#L1
+CVE-2023-29300 | Adobe ColdFusion - Pre-Auth Remote Code Execution | [502] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-29300.yaml#L1
+CVE-2023-30210 | OURPHP <= 7.2.0 - Cross Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-30210.yaml#L1
+CVE-2023-3197 | WordPress MStore API <= 4.0.1 - Unauthenticated SQL Injection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-3197.yaml#L1
+CVE-2023-33568 | Dolibarr Unauthenticated Contacts Database Theft | [552] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-33568.yaml#L1
+CVE-2023-34598 | Gibbon v25.0.0 - Local File Inclusion | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-34598.yaml#L1
+CVE-2023-35156 | XWiki >= 6.0-rc-1 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-35156.yaml#L1
+CVE-2023-36347 | POS Codekop v2.0 - Broken Authentication | [306] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-36347.yaml#L1
+CVE-2023-37979 | Ninja Forms < 3.6.26 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-37979.yaml#L1
+CVE-2023-38875 | PHP Login System 2.0.1 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-38875.yaml#L1
+CVE-2023-39650 | PrestaShop Theme Volty CMS Blog - SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-39650.yaml#L1
+CVE-2023-40755 | PHPJabbers Callback Widget v1.0 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-40755.yaml#L1
+CVE-2023-41621 | Emlog Pro v2.1.14 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-41621.yaml#L1
+CVE-2023-43323 | mooSocial 3.1.8 - External Service Interaction | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-43323.yaml#L1
+CVE-2023-45038 | QNAP Music Station < 5.4.0 - Authentication Bypass | [287] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-45038.yaml#L1
+CVE-2023-46574 | TOTOLINK A3700R - Command Injection | [77] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-46574.yaml#L1
+CVE-2023-48023 | Anyscale Ray 2.6.3 and 2.8.0 - Server-Side Request Forgery | [441 918] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-48023.yaml#L1
+CVE-2023-49785 | ChatGPT-Next-Web - SSRF/XSS | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-49785.yaml#L1
+CVE-2023-52085 | Winter CMS Local File Inclusion - (LFI) | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-52085.yaml#L1
+CVE-2023-5991 | Hotel Booking Lite < 4.8.5 - Arbitrary File Download & Deletion | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-5991.yaml#L1
+CVE-2023-6389 | WordPress Toolbar <= 2.2.6 - Open Redirect | [601] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-6389.yaml#L1
+CVE-2023-6909 | Mlflow <2.9.2 - Path Traversal | [29] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2023/CVE-2023-6909.yaml#L1
+CVE-2024-0250 | Analytics Insights for Google Analytics 4 < 6.3 - Open Redirect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-0250.yaml#L1
+CVE-2024-10571 | Chartify – WordPress Chart Plugin < 2.9.6 - Local File Inclusion | [98] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-10571.yaml#L1
+CVE-2024-11728 | KiviCare Clinic & Patient Management System (EHR) <= 3.6.4 - SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-11728.yaml#L1
+CVE-2024-12749 | WordPress Competition Form Plugin <= 2.0 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-12749.yaml#L1
+CVE-2024-13222 | WordPress User Messages <= 1.2.4 - Reflected XSS | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-13222.yaml#L1
+CVE-2024-13625 | Tube Video Ads Lite - Reflected XSS | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-13625.yaml#L1
+CVE-2024-1728 | Gradio > 4.19.1 UploadButton - Path Traversal | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-1728.yaml#L1
+CVE-2024-21887 | Ivanti Connect Secure (9.x, 22.x) and Ivanti Policy Secure (9.x, 22.x) - Command Injection | [77] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-21887.yaml#L1
+CVE-2024-24116 | Ruijie RG-NBS2009G-P - Improper Authentication | [287] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-24116.yaml#L1
+CVE-2024-27115 | SOPlanning - Remote Code Execution | [434] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-27115.yaml#L1
+CVE-2024-2863 | LG LED Assistant - Thumbnail Path Traversal File Upload | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-2863.yaml#L1
+CVE-2024-29868 | Apache StreamPipes <= 0.93.0 - Use of Cryptographically Weak PRNG in Recovery Token Generation | [338] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-29868.yaml#L1
+CVE-2024-3080 | ASUS DSL-AC88U - Authentication Bypass | [287] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-3080.yaml#L1
+CVE-2024-32399 | RaidenMAILD Mail Server v.4.9.4 - Path Traversal | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-32399.yaml#L1
+CVE-2024-33605 | Sharp Multifunction Printers - Directory Listing | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-33605.yaml#L1
+CVE-2024-3552 | Web Directory Free < 1.7.0 - SQL Injection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-3552.yaml#L1
+CVE-2024-36991 | Splunk Enterprise - Local File Inclusion | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-36991.yaml#L1
+CVE-2024-38475 | Sonicwall - Pre-Authentication Arbitrary File Read | [116] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-38475.yaml#L1
+CVE-2024-4040 | CrushFTP VFS - Sandbox Escape LFR | [94 1336] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-4040.yaml#L1
+CVE-2024-4325 | Gradio - Server-Side Request Forgery | [918] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-4325.yaml#L1
+CVE-2024-44849 | Qualitor <= 8.24 - Remote Code Execution | [434] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-44849.yaml#L1
+CVE-2024-46938 | Sitecore Experience Platform <= 10.4 - Arbitrary File Read | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-46938.yaml#L1
+CVE-2024-4879 | ServiceNow UI Macros - Template Injection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-4879.yaml#L1
+CVE-2024-51211 | openSIS Classic v9.1 - SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-51211.yaml#L1
+CVE-2024-53504 | SiYuan 3.1.11 - SQL Injection via searchHistory | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-53504.yaml#L1
+CVE-2024-55457 | MasterSAM Star Gate v11 - Local File Inclusion | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-55457.yaml#L1
+CVE-2024-5765 | WpStickyBar <= 2.1.0 - SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-5765.yaml#L1
+CVE-2024-6250 | LOLLMS WebUI - Absolute Path Traversal | [36] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-6250.yaml#L1
+CVE-2024-6746 | EasySpider 0.6.2 - Arbitrary File Read | [24] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-6746.yaml#L1
+CVE-2024-7313 | Shield Security Plugin < 20.0.6 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-7313.yaml#L1
+CVE-2024-8484 | REST API TO MiniProgram <= 4.7.1 - SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-8484.yaml#L1
+CVE-2024-9061 | WP Popup Builder Popup Forms and Marketing Lead Generation <= 1.3.5 - Arbitrary Shortcode Execution | [94] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-9061.yaml#L1
+CVE-2024-9935 | PDF Generator Addon for Elementor Page Builder <= 1.7.5 - Arbitrary File Download | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2024/CVE-2024-9935.yaml#L1
+CVE-2025-1097 | Ingress-Nginx Controller - Configuration Injection via Unsanitized `auth-tls-match-cn` Annotation | [20] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2025/CVE-2025-1097.yaml#L1
+CVE-2025-12536 | SureForms <= 1.13.1 - Sensitive Information Exposure | [862] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2025/CVE-2025-12536.yaml#L1
+CVE-2025-13920 | WP Directory Kit < 1.5.0 - Unauthenticated Email Exposure | [862] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2025/CVE-2025-13920.yaml#L1
+CVE-2025-1974-k8s | Ingress-Nginx Controller - Unauthenticated Remote Code Execution | []  |  | code |  | cloud/kubernetes/cves/2025/CVE-2025-1974-k8s.yaml#L1
+CVE-2025-23211 | Tandoor Recipes < 1.5.24 - Jinja2 SSTI RCE | [94 1336] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2025/CVE-2025-23211.yaml#L1
+CVE-2025-25291 | GitLab - SAML Authentication Bypass | [347] field |  | code |  | code/cves/2025/CVE-2025-25291.yaml#L1
+CVE-2025-27218 | Sitecore Experience Manager (XM)/Experience Platform (XP) 10.4 - Insecure Deserialization | [94] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2025/CVE-2025-27218.yaml#L1
+CVE-2025-2907 | Order Delivery Date Pro for WooCommerce < 12.3.1 - Arbitrary Option Update | [862] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2025/CVE-2025-2907.yaml#L1
+CVE-2025-32395 | Vite - Path Traversal | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2025/CVE-2025-32395.yaml#L1
+CVE-2025-34031 | Moodle Jmol Filter 6.1 - Local File Inclusion | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2025/CVE-2025-34031.yaml#L1
+CVE-2025-3605 | WordPress Frontend Login and Registration Blocks Plugin 1.0.7 - Privilege Escalation | [639] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2025/CVE-2025-3605.yaml#L1
+CVE-2025-4302 | Stop User Enumeration WordPress plugin - Authentication Bypass | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2025/CVE-2025-4302.yaml#L1
+CVE-2025-46554 | XWiki REST API - Attachments Disclosure | [285] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2025/CVE-2025-46554.yaml#L1
+CVE-2025-48827 | vBulletin 5.0.0-6.0.3 - Authentication Bypass | [424] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2025/CVE-2025-48827.yaml#L1
+CVE-2025-51482 | Letta Letta 0.7.12 - Remote Code Execution | [94] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2025/CVE-2025-51482.yaml#L1
+CVE-2025-53558 | ZTE ZXHN-F660T/F660A - Default Credentials | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2025/CVE-2025-53558.yaml#L1
+CVE-2025-55150 | Stirling-PDF < 1.1.0 - Server-Side Request Forgery | [918] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2025/CVE-2025-55150.yaml#L1
+CVE-2025-57618 | StarNet FastX 3 - Arbitrary File Read | [24] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2025/CVE-2025-57618.yaml#L1
+CVE-2025-59341 | esm.sh <= v136 - Local File Inclusion | [23] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2025/CVE-2025-59341.yaml#L1
+CVE-2025-6205 | DELMIA Apriso - Broken Access Control | [862] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2025/CVE-2025-6205.yaml#L1
+CVE-2025-66516 | Apache Tika - XML External Entity Injection | [611] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2025/CVE-2025-66516.yaml#L1
+CVE-2025-69985 | FUXA <= 1.2.8 - Authentication Bypass to Remote Code Execution | [288] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2025/CVE-2025-69985.yaml#L1
+CVE-2025-9196 | Trinity Audio <= 5.21.0 - Information Exposure | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2025/CVE-2025-9196.yaml#L1
+CVE-2026-0769 | Langflow - Remote Code Execution via custom_component eval_custom_component_code | [94] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-0769.yaml#L1
+CVE-2026-105133 | AhsayCBS - JSON API Authentication Bypass | [287] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-105133.yaml#L1
+CVE-2026-110355 | Imperia CMS SiteActive <=11.5.4 - Unauthenticated SSTI Remote Code Execution | [94] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-110355.yaml#L1
+CVE-2026-116069 | NiubiGEO - Server-Side Request Forgery | [918] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-116069.yaml#L1
+CVE-2026-118168 | MapPress < 2.97.15 - Unauthenticated User Email Disclosure | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-118168.yaml#L1
+CVE-2026-120846 | Uncanny Automator <= 7.7.1 - Unauthenticated Recipe Disclosure | [862] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-120846.yaml#L1
+CVE-2026-125357 | Munin munin-httpd 2.99.1-2.999.18 - Unauthenticated Path Traversal | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-125357.yaml#L1
+CVE-2026-129244 | GeoServer WFS Stored-Query - Data Directory Path Disclosure | [209] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-129244.yaml#L1
+CVE-2026-135208 | Kerberos Agent - Authentication Bypass | [1394] field |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/kerberos-agent-default-jwt.yaml#L1
+CVE-2026-16062 | Event Booking Manager for WooCommerce <= 5.3.6 - PHP Object Injection | [502] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-16062.yaml#L1
+CVE-2026-18937 | WordPress Broken Link Checker < 2.4.12 - Remote Code Execution | [94] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-18937.yaml#L1
+CVE-2026-2113 | tpadmin <= 1.3.12 - Remote Code Execution | [434] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-2113.yaml#L1
+CVE-2026-22812 | OpenCode < 1.0.216 - Unauthenticated Remote Code Execution | [306] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-22812.yaml#L1
+CVE-2026-24207 | NVIDIA Triton Inference Server <= 26.02 - Authentication Bypass | [288] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-24207.yaml#L1
+CVE-2026-26190 | Milvus - Unauthenticated Metrics API Access | [306] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-26190.yaml#L1
+CVE-2026-27796 | Homarr < 1.54.0 - Information Disclosure | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-27796.yaml#L1
+CVE-2026-29014 | MetInfo CMS <= 8.1 - Remote Code Execution | [94] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-29014.yaml#L1
+CVE-2026-31431 | Copy Fail - Linux Kernel Local Privilege Escalation via AF_ALG | [787] field |  |  |  | code/cves/2026/CVE-2026-31431.yaml#L1
+CVE-2026-33032 | Nginx UI - Broken Access Control | [306] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-33032.yaml#L1
+CVE-2026-3396 | WCAPF WooCommerce Ajax Product Filter - SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-3396.yaml#L1
+CVE-2026-3514 | Prefect Server < 3.6.22 - Authentication Bypass via Health Check Path Suffix | [863] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-3514.yaml#L1
+CVE-2026-39808 | Fortinet FortiSandbox - Command Injection | [78] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-39808.yaml#L1
+CVE-2026-41130 | Craft CMS < 4.17.9, < 5.9.15 - Unauthenticated Server-Side Request Forgery | [918] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-41130.yaml#L1
+CVE-2026-42208 | LiteLLM - SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-42208.yaml#L1
+CVE-2026-44343 | WGDashboard < 4.3.2 - Unauthenticated File Read | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-44343.yaml#L1
+CVE-2026-46670 | YesWiki < 4.6.4 - Unauthenticated SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-46670.yaml#L1
+CVE-2026-49049 | JoomShaper Helix3 <=3.1.0 - Unauthenticated Arbitrary JSON File Write | [284] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-49049.yaml#L1
+CVE-2026-52715 | GEO my WP <= 4.5.5 - Unauthenticated SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-52715.yaml#L1
+CVE-2026-54069 | SiYuan Note <= 3.6.5 - Authentication Bypass | [346] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-54069.yaml#L1
+CVE-2026-55641 | 9router < 0.5.2 - Authentication Bypass via Host Header Spoofing | [290] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-55641.yaml#L1
+CVE-2026-58138 | Orkes Conductor 3.21.21-3.30.1 - Remote Code Execution | [94] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-58138.yaml#L1
+CVE-2026-61500 | Rejetto HFS 3.0.0 - 3.2.0 - Session Forgery via Predictable Signing Key | [338] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-61500.yaml#L1
+CVE-2026-63520 | Microsoft Office SharePoint - Remote Code Execution | [20] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-63520.yaml#L1
+CVE-2026-6854 | My Calendar < 3.7.9 - Unauthenticated SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-6854.yaml#L1
+CVE-2026-75128 | Langchain-Chatchat <= 0.3.1.3 - Unauthenticated RCE | [306] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-75128.yaml#L1
+CVE-2026-80462 | Chef Automate API Gateway - Authentication Bypass | [306] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-80462.yaml#L1
+CVE-2026-84434 | WordPress Gravity Forms Plugin <=3.1.0.4 - Unauthenticated Arbitrary File Upload | [434] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-84434.yaml#L1
+CVE-2026-87916 | WPBot - Unauthenticated Chat Session Data Disclosure | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-87916.yaml#L1
+CVE-2026-9282 | W3 Total Cache <= 2.9.4 - Unauthenticated Arbitrary File Read | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/cves/2026/CVE-2026-9282.yaml#L1
+Chase-phish | Chase phishing Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/osint/phishing/chase-phish.yaml#L1
+account-lockout-threshold | Account Lockout Threshold Check | []  |  | code |  | code/windows/audit/kisa/account-lockout-threshold.yaml#L1
+acme-challenge-detect | ACME DNS Challenge - Detect | []  |  |  |  | dns/acme-challenge-detect.yaml#L1
+acunetix-login | Acunetix Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/acunetix-login.yaml#L1
+admidio-detect | Admidio - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/admidio-detect.yaml#L1
+adobe-connect-username-exposure | Adobe Connect Username Exposure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/adobe/adobe-connect-username-exposure.yaml#L1
+aem-anonymous-write | Adobe Experience Manager (AEM) - Anonymous JCR Node Creation | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/aem/aem-anonymous-write.yaml#L1
+aem-felix-console | Adobe Experience Manager Felix Console - Default Login | [522] field |  | default,headless,code,self-contained,global-matchers,file |  | http/default-logins/aem/aem-felix-console.yaml#L1
+aem-sling-userinfo | Adobe AEM Sling User Info Servlet Exposure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/aem/aem-sling-userinfo.yaml#L1
+age-public-key | Age Recipient (X25519 public key) | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/tokens/age/age-public-key.yaml#L1
+airflow-configuration-exposure | Apache Airflow Configuration Page - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/configs/airflow-configuration-exposure.yaml#L1
+akamai-cloudtest | Akamai CloudTest Panel | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/akamai-cloudtest.yaml#L1
+alibaba-anyproxy-lfi | Alibaba Anyproxy fetchBody File - Path Traversal | [23 73] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/other/alibaba-anyproxy-lfi.yaml#L1
+allen-bradley-plc5-detect | Allen-Bradley PLC-5 Series PLC - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | network/detection/ics/allen-bradley/allen-bradley-plc5-detect.yaml#L1
+amazon-ec2-detect | Amazon EC2 Server Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/aws/amazon-ec2-detect.yaml#L1
+american-express-phish | american-express phishing Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/osint/phishing/american-express-phish.yaml#L1
+ancestrycdn-angular-csp-bypass | Content-Security-Policy Bypass - AncestryCDN Angular | []  |  |  |  | dast/vulnerabilities/xss/csp-bypass/ancestrycdn-angular-csp-bypass.yaml#L1
+ansible-awx-detect | Ansible AWX Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/ansible-awx-detect.yaml#L1
+apache-answer-detect | Apache Answer - Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/apache/apache-answer-detect.yaml#L1
+apache-gravitino-detect | Apache Gravitino - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/apache/apache-gravitino-detect.yaml#L1
+apache-livy-logs | Apache Livy - Logs Exposed | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/logs/apache-livy-logs.yaml#L1
+apache-shenyu-default-login | Apache ShenYu Admin - Default Login | [522] field |  | default,headless,code,self-contained,global-matchers,file |  | http/default-logins/apache/apache-shenyu-default-login.yaml#L1
+apache-tika-detect | Apache Tika - Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/apache/apache-tika-detect.yaml#L1
+api-abstract-phone-validation | Abstract Api Phone Validation Test | []  |  | code,self-contained |  | http/token-spray/api-abstract-phone-validation.yaml#L1
+api-asana | Asana API Test | []  |  | code,self-contained |  | http/token-spray/api-asana.yaml#L1
+api-calendarific | Calendarific API Test | []  |  | code,self-contained |  | http/token-spray/api-calendarific.yaml#L1
+api-currencyscoop | CurrencyScoop API Test | []  |  | code,self-contained |  | http/token-spray/api-currencyscoop.yaml#L1
+api-front | Frontapp API | []  |  | code,self-contained |  | http/token-spray/api-front.yaml#L1
+api-googlenearbysearch | Google Nearby Search API Test | []  |  | code,self-contained |  | http/token-spray/google-nearbysearch.yaml#L1
+api-improvmx | ImprovMX API Test | []  |  | code,self-contained |  | http/token-spray/api-improvmx.yaml#L1
+api-lokalise | Lokalise API Test | []  |  | code,self-contained |  | http/token-spray/api-lokalise.yaml#L1
+api-nownodes | Nownodes API Test | []  |  | code,self-contained |  | http/token-spray/api-nownodes.yaml#L1
+api-pinata | Pinata API Test | []  |  | code,self-contained |  | http/token-spray/api-pinata.yaml#L1
+api-sentry | Sentry API Test | []  |  | code,self-contained |  | http/token-spray/api-sentry.yaml#L1
+api-tinypng | TinyPNG API Test | []  |  | code,self-contained |  | http/token-spray/api-tinypng.yaml#L1
+apicurio-registry-unauth | Apicurio Registry - Unauthenticated Access | [306] field |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/apicurio-registry-unauth.yaml#L1
+applejeus-malware-hash | AppleJeus Malware Hash - Detect | []  |  | file |  | file/malware/hash/applejeus-malware-hash.yaml#L1
+arangodb-web-interface | ArangoDB Web Interface - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/arangodb-web-Interface.yaml#L1
+arize-phoenix-panel | Arize Phoenix - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/arize-phoenix-panel.yaml#L1
+aruba-via-vpn-panel | Aruba VIA VPN - Login Panel | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/aruba-via-vpn-panel.yaml#L1
+aspose-file-download | Wordpress Aspose Cloud eBook Generator - Local File Inclusion | [23 73] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/wordpress/aspose-file-download.yaml#L1
+atlantis-dashboard | Atlantis Dashboard - Exposure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/atlantis-dashboard.yaml#L1
+audiocodes-default-login | AudioCodes 310HD, 320HD, 420HD, 430HD & 440HD - Default Login | [798] field |  | default,headless,code,self-contained,global-matchers,file |  | http/default-logins/audiocodes/audiocodes-default-login.yaml#L1
+autodesk-phish | Autodesk phishing Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/osint/phishing/autodesk-phish.yaml#L1
+avburner-malware-hash | AVBurner Malware Hash - Detect | []  |  | file |  | file/malware/hash/avburner-malware-hash.yaml#L1
+aws-account-id | AWS Account ID | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/tokens/amazon/aws-account-id.yaml#L1
+aws-secret-key | AWS Secret Key | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/tokens/amazon/aws-secret-key.yaml#L1
+azon-dominator-sqli | Azon Dominator - SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/other/azon-dominator-sqli.yaml#L1
+azure-apim-tls-config-weak | Azure API Management Weak TLS Configured | []  |  | code |  | cloud/azure/apimanagement/azure-apim-tls-config-weak.yaml#L1
+azure-blob-lifecycle-not-enabled | Azure Blob Storage Lifecycle Management Not Enabled | []  |  | code |  | cloud/azure/storageaccounts/azure-blob-lifecycle-not-enabled.yaml#L1
+azure-env | Azure Environment Validation | []  |  | code |  | cloud/azure/azure-env.yaml#L1
+azure-keyvault-ssl-autorenewal-missing | Missing SSL Certificate Auto-Renewal in Azure Key Vaults | []  |  | code |  | cloud/azure/keyvault/azure-keyvault-ssl-autorenewal-missing.yaml#L1
+azure-nsg-mongodb-unrestricted | Unrestricted MongoDB Access in Azure NSGs | []  |  | code |  | cloud/azure/network/azure-nsg-mongodb-unrestricted.yaml#L1
+azure-pipelines-exposed | Azure Pipelines Configuration File Disclosure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/files/azure-pipelines-exposed.yaml#L1
+azure-search-service-managed-identity-disabled | Azure Search Service Managed Identity Not Enabled | []  |  | code |  | cloud/azure/search/azure-search-service-managed-identity-disabled.yaml#L1
+azure-storage-byok-not-used | Azure Storage Account Not Using BYOK | []  |  | code |  | cloud/azure/storageaccounts/azure-storage-byok-not-used.yaml#L1
+azure-vm-byok-disk-volumes-not-enabled | Azure VM Disk Volumes BYOK Encryption Not Enabled | []  |  | code |  | cloud/azure/virtualmachines/azure-vm-byok-disk-volumes-not-enabled.yaml#L1
+azure-vmss-auto-repairs-disabled | Azure VMSS Automatic Instance Repairs Not Enabled | []  |  | code |  | cloud/azure/virtualmachines/azure-vmss-auto-repairs-disabled.yaml#L1
+backstage-detect | Backstage - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/backstage-detect.yaml#L1
+barco-clickshare-default-login | Barco ClickShare - Default Login | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/default-logins/barco-clickshare-default-login.yaml#L1
+bdsmsingles | Bdsmsingles User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/bdsmsingles.yaml#L1
+beyondtrust-login-server | BeyondTrust Privileged Access Management Login - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/beyondtrust-login-server.yaml#L1
+bigip-icontrol-rest | F5 BIG-IP iControl REST Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/bigip-rest-panel.yaml#L1
+bitbucket-phish | Bitbucket phishing Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/osint/phishing/bitbucket-phish.yaml#L1
+bittrex-secretkey | Bittrex Secret Key | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/tokens/bittrex/bittrex-secretkey.yaml#L1
+blade-oob | Laravel Blade 11.27.2 - Out of Band Template Injection | []  |  | dast |  | dast/vulnerabilities/ssti/oob/blade-oob.yaml#L1
+bludit-detect | Bludit - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/bludit-detect.yaml#L1
+bolt-cms-panel | BoltCMS Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/bolt-cms-panel.yaml#L1
+braintree-access-token | PayPal Braintree Access Token Disclosure | [522 540] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/tokens/paypal/braintree-access-token.yaml#L1
+bsdi-ftp-detect | BSDI FTP Service - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | network/detection/ftp/bsdi-ftp-detect.yaml#L1
+bunpro | Bunpro User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/bunpro.yaml#L1
+cache-poisoning-xss | Cache Poisoning - Stored XSS | [80] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/generic/cache-poisoning-xss.yaml#L1
+calaos-webapp-detect | Calaos Web App - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/calaos-webapp-detect.yaml#L1
+canon-ir-adv | Canon iR-ADV Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/canon/canon-ir-adv.yaml#L1
+cas-login | CAS Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/cas-login.yaml#L1
+ccm-detect | Clear-Com Core Configuration Manager Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/ccm-detect.yaml#L1
+chameleon-oob | Chameleon - Out of Band Template Injection | []  |  | dast |  | dast/vulnerabilities/ssti/oob/chameleon-oob.yaml#L1
+chatgpt-web-unauth | ChatGPT Web - Unauthorized Access | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/chatgpt-web-unauth.yaml#L1
+cherry-lfi | WordPress Cherry < 1.2.7 - Unauthenticated Arbitrary File Upload and Download | [23 73] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/wordpress/cherry-lfi.yaml#L1
+churchcrm-installer | ChurchCRM - Setup Exposure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/installer/churchcrm-installer.yaml#L1
+cisco-edge-340 | Cisco Edge 340 Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/cisco/cisco-edge-340.yaml#L1
+cisco-smi-exposure | Cisco Smart Install Endpoints Exposure | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | network/exposures/cisco-smi-exposure.yaml#L1
+citrix-xenapp-log4j-rce | Citrix XenApp - Remote Code Execution (Apache Log4j) | [77 502] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/other/citrix-xenapp-log4j-rce.yaml#L1
+cleo-vlproxy-ftp-detect | Cleo VLProxy FTP Service - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | network/detection/ftp/cleo-vlproxy-ftp-detect.yaml#L1
+cloudbeaver-detect | CloudBeaver Community - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/cloudbeaver-detect.yaml#L1
+cloudfront-logging-disabled | Cloudfront Logging Disabled | []  |  | code |  | cloud/aws/cloudfront/cloudfront-logging-disabled.yaml#L1
+cloudtrail-logs-not-encrypted | CloudTrail Logs Not Encrypted | []  |  | code |  | cloud/aws/cloudtrail/cloudtrail-logs-not-encrypted.yaml#L1
+cobbler-version | Cobbler Version Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/cobbler-version.yaml#L1
+codeforces | Codeforces User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/codeforces.yaml#L1
+codoso-malware-hash | Codoso APT Malware Hash - Detect | []  |  | file |  | file/malware/hash/codoso-malware-hash.yaml#L1
+combodo-itop-installer | Combodo iTop Installer/Upgrade - Exposure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/installer/combodo-itop-installer.yaml#L1
+concrete5-detect | Concrete5 Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/concrete5-detect.yaml#L1
+confluent-schema-registry-unauth | Confluent Schema Registry - Unauthenticated API Access | [306] field |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/confluent-schema-registry-unauth.yaml#L1
+cookie-injection | Parameter based cookie injection | []  |  | dast |  | dast/vulnerabilities/crlf/cookie-injection.yaml#L1
+couchbase-sync-gateway | Couchbase Sync Gateway | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/couchbase-sync-gateway.yaml#L1
+cpanel-mailman-xss | cPanel Mailman - Cross-Site Scripting | [80] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/cpanel/cpanel-mailman-xss.yaml#L1
+crawlab-lfi | Crawlab - Arbitrary File Read | [23 73] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/other/crawlab-lfi.yaml#L1
+cross-site-tracing-xss | Cross Site Tracing - Cross-Site Scripting | [80] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/cross-site-tracing-xss.yaml#L1
+csp-script-src-wildcard | Content-Security-Policy "script-src" Wildcard Detected | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/csp-script-src-wildcard.yaml#L1
+cvat-panel | CVAT Computer Vision Annotation Tool - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/cvat-panel.yaml#L1
+cyberstrikeai-panel | Ed1s0nZ CyberStrikeAI - Panel | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/cyberstrikeai-panel.yaml#L1
+darkstat-detect | Detect Darkstat Reports | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/logs/darkstat-detect.yaml#L1
+datagerry-panel | Datagerry Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/datagerry-panel.yaml#L1
+dbgate-unauth-rce | DbGate Web Client - Unauthenticated Remote Command Execution | [78 94] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/dbgate-unauth-rce.yaml#L1
+deepmail-panel | Advanced eMail Solution DEEPMail - Panel | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/deepmail-panel.yaml#L1
+default-fastcgi-page | Fastcgi Default Test Page | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/default-fastcgi-page.yaml#L1
+default-tengine-page | Tengine Default Page | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/default-tengine-page.yaml#L1
+dell-laser-printer-unauth | Dell Laser Printer - Unauthenticated Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/iot/dell-laser-printer-unauth.yaml#L1
+deprecated-tls | Deprecated SSL/TLS Protocols - Detect | [327] field |  | default,headless,code,self-contained,global-matchers,file |  | ssl/deprecated-tls.yaml#L1
+deviantart | DeviantArt User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/deviantart.yaml#L1
+dibiz | DIBIZ User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/dibiz.yaml#L1
+diigo | Diigo User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/diigo.yaml#L1
+discord-client-id | Discord Client ID | []  |  | file |  | file/keys/discord/discord-client-id.yaml#L1
+disqus | Disqus User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/disqus.yaml#L1
+dlink-n300-backup | DSL-124 Wireless N300 ADSL2+ - Backup File Disclosure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/dlink-n300-backup.yaml#L1
+dnssec-detection | DNSSEC Detection | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | dns/dnssec-detection.yaml#L1
+docmost-panel | Docmost Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/docmost-panel.yaml#L1
+domibus-detect | Domibus - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/domibus-detect.yaml#L1
+doris-default-login | Apache Doris - Default Login | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/default-logins/apache/doris-default-login.yaml#L1
+dragonfly-panel | DragonFly Login - Panel | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/dragonfly-panel.yaml#L1
+druid-default-login | Alibaba Druid Monitor Default Login | [798] field |  | default,headless,code,self-contained,global-matchers,file |  | http/default-logins/druid/druid-default-login.yaml#L1
+dubnium-sshopenssl-malware-hash | Dubnium Sample SSHOpenSSL Hash - Detect | []  |  | file |  | file/malware/hash/dubnium-sshopenssl-malware-hash.yaml#L1
+dynatrace-api-token | Dynatrace API Token | [522 540] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/tokens/dynatrace/dynatrace-api-token.yaml#L1
+easycvr-user-info-disclosure | EasyCVR User - Information Disclosure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/other/easycvr-user-info-disclosure.yaml#L1
+ec2-public-ip | Public IP on EC2 Instances | []  |  | code |  | cloud/aws/ec2/ec2-public-ip.yaml#L1
+ec2-unrestricted-ssh | Unrestricted SSH Access in EC2 | []  |  | code |  | cloud/aws/ec2/ec2-unrestricted-ssh.yaml#L1
+ecology-verifyquicklogin-auth-bypass | Weaver e-cology verifyquicklogin.jsp - Auth Bypass | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/weaver/ecology-verifyquicklogin-auth-bypass.yaml#L1
+eks-aws-managed-iam-policy | Use AWS-managed policy to manage AWS resources | []  |  | code |  | cloud/aws/eks/eks-aws-managed-iam-policy.yaml#L1
+elasticsearch-default-login | ElasticSearch - Default Login | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/default-logins/elasticsearch/elasticsearch-default-login.yaml#L1
+emerson-intellislot-webcard | Emerson Network Power IntelliSlot Web Card - Exposure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/iot/emerson-intellislot-webcard.yaml#L1
+encryption-intransit-disabled | RDS Encryption in Transit - Disabled | []  |  | code |  | cloud/alibaba/rds/encryption-intransit-disabled.yaml#L1
+epson-access-detect | Epson Device Unauthorized Access Detect | [668] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/epson-access-detect.yaml#L1
+eset-protect-panel | Eset Protect Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/eset-protect-panel.yaml#L1
+etoro | EToro User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/etoro.yaml#L1
+exacqvision-default-login | ExacqVision Default Login | [798] field |  | default,headless,code,self-contained,global-matchers,file |  | http/default-logins/exacqvision/exacqvision-default-login.yaml#L1
+exposed-docker-api | Exposed Docker API | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/exposed-docker-api.yaml#L1
+exposed-svn | SVN Configuration - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/configs/exposed-svn.yaml#L1
+ezcob-malware | Ezcob Malware - Detect | []  |  | file |  | file/malware/ezcob-malware.yaml#L1
+falcosidekick-panel | Falcosidekick UI Login Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/falcosidekick-panel.yaml#L1
+fastgpt-panel | FastGPT Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/fastgpt-panel.yaml#L1
+fatpipe-mpvpn-panel | FatPipe MPVPN - Panel Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/fatpipe-mpvpn-panel.yaml#L1
+fiberhome-router-detect | Fiberhome Router - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/fiberhome-router-detect.yaml#L1
+file-idle-timeout-interval | Set SSH Idle Timeout Interval | []  |  | file |  | file/audit/ssh/file-idle-timeout-Interval.yaml#L1
+filegator-panel | FileGator Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/filegator-panel.yaml#L1
+finicity-clientsecret | Finicity Client Secret | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/tokens/finicity/finicity-clientsecret.yaml#L1
+firemon-asset-manager-panel | FireMon Asset Manager - Login Panel | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/firemon-asset-manager-panel.yaml#L1
+flickr | Flickr User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/flickr.yaml#L1
+flower-detect | Flower - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/flower-detect.yaml#L1
+forcepoint-applicance | Forcepoint Appliance | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/forcepoint-applicance.yaml#L1
+fortimanager-certificate | Fortinet FortiManager Certificate - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | ssl/fortinet/fortimanager-certificate.yaml#L1
+fortiwlm-panel | Fortinet FortiWLM Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/fortinet/fortiwlm-panel.yaml#L1
+frappe-panel | Frappe Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/frappe-panel.yaml#L1
+friendfinder | FriendFinder User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/friendfinder.yaml#L1
+ftp-client | Ensure FTP Client is Not Installed | []  |  |  |  | code/linux/audit/ftp-client.yaml#L1
+funkwhale-detect | Funkwhale - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/funkwhale-detect.yaml#L1
+gamespot | Gamespot User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/gamespot.yaml#L1
+gcloud-bigquery-cmek-not-enabled | BigQuery Dataset Encryption with Customer-Managed Encryption Keys Not Enabled | []  |  | code |  | cloud/gcp/bigquery/gcloud-bigquery-cmek-not-enabled.yaml#L1
+gcloud-disk-image-public-access | Disk Images Publicly Shared | []  |  | code |  | cloud/gcp/compute/gcloud-disk-image-public-access.yaml#L1
+gcloud-func-no-vpc-access | No Serverless VPC Access in Google Cloud Functions | []  |  | code |  | cloud/gcp/function/gcloud-func-no-vpc-access.yaml#L1
+gcloud-gke-notifications-disabled | GKE Clusters Without Critical Notifications Enabled | []  |  | code |  | cloud/gcp/gke/gcloud-gke-notifications-disabled.yaml#L1
+gcloud-instance-group-autohealing-disabled | Instance Group Autohealing Not Enabled | []  |  | code |  | cloud/gcp/compute/gcloud-instance-group-autohealing-disabled.yaml#L1
+gcloud-org-allowed-apis | Google Cloud APIs and Services Not Restricted | []  |  | code |  | cloud/gcp/resourcemanager/gcloud-org-allowed-apis.yaml#L1
+gcloud-org-vpn-peer-ips | VPN Peer IP Addresses Not Restricted | []  |  | code |  | cloud/gcp/resourcemanager/gcloud-org-vpn-peer-ips.yaml#L1
+gcloud-pubsub-crossproject-access | Pub/Sub Subscription Cross-Project Access | []  |  | code |  | cloud/gcp/pubsub/gcloud-pubsub-crossproject-access.yaml#L1
+gcloud-sql-log-lock-waits-disabled | Log Lock Waits Flag Disabled for PostgreSQL Database Instances | []  |  | code |  | cloud/gcp/sql/gcloud-sql-log-lock-waits-disabled.yaml#L1
+gcloud-unrestricted-rdp-access | Check for Unrestricted RDP Access | []  |  | code |  | cloud/gcp/vpc/gcloud-unrestricted-rdp-access.yaml#L1
+gcloud-vm-disk-cmk-not-enabled | Virtual Machine Disk Encryption with Customer-Managed Keys Not Enabled | []  |  | code |  | cloud/gcp/compute/gcloud-vm-disk-cmk-not-enabled.yaml#L1
+gcp-cloud-func-gen1-deprecated | Deprecated 1st Generation Google Cloud Functions | []  |  | code |  | cloud/gcp/function/gcp-cloud-func-gen1-deprecated.yaml#L1
+generic-blind-xxe | Generic Blind XXE | [611] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/generic/generic-blind-xxe.yaml#L1
+geoserver-login-panel | GeoServer Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/geoserver-login-panel.yaml#L1
+ghost-takeover | ghost takeover detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/takeovers/ghost-takeover.yaml#L1
+gitblit-panel | Gitblit Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/gitblit-panel.yaml#L1
+github-gemfile-files | Github Gemfiles | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/files/github-gemfile-files.yaml#L1
+gitlab-page-csp-bypass | Content-Security-Policy Bypass - GitLab Page | []  |  |  |  | dast/vulnerabilities/xss/csp-bypass/gitlab-page-csp-bypass.yaml#L1
+gitter-access-token | Gitter Access Token | []  |  | file |  | file/keys/gitter-access-token.yaml#L1
+glpi-default-login | GLPI Default Login | [798] field |  | default,headless,code,self-contained,global-matchers,file |  | http/default-logins/glpi/glpi-default-login.yaml#L1
+goanywhere-mft-login | GoAnywhere Managed File Transfer Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/goanywhere-mft-login.yaml#L1
+gokapi-detect | Gokapi - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/gokapi-detect.yaml#L1
+google-clientid | Google Client ID | []  |  | file |  | file/keys/google/google-clientid.yaml#L1
+google-services-json | Google Service Json | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/files/google-services-json.yaml#L1
+gozi-malware | Gozi Malware - Detect | []  |  | file |  | file/malware/gozi-malware.yaml#L1
+grafana-detect | Grafana Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/grafana-detect.yaml#L1
+graphql-alias-batching | GraphQL Alias-based Batching | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/graphql/graphql-alias-batching.yaml#L1
+graphql-ruby-detect | Graphql Ruby Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/graphql/graphql-ruby-detect.yaml#L1
+greenbone-panel | Greenbone Security Assistant Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/greenbone-panel.yaml#L1
+gsoap-lfi | gSOAP 2.8 - Local File Inclusion | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/other/gsoap-lfi.yaml#L1
+h2console-panel | H2 Console Web Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/h2console-panel.yaml#L1
+haivision-media-platform-panel | Haivision Media Platform Login Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/haivision-media-platform-panel.yaml#L1
+hashicorp-consul-agent | Hashicorp Consul Agent - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/hashicorp-consul-agent.yaml#L1
+hcaptcha-js-csp-bypass | Content-Security-Policy Bypass - hCaptcha JS | []  |  |  |  | dast/vulnerabilities/xss/csp-bypass/hcaptcha-js-csp-bypass.yaml#L1
+here-api-csp-bypass | Content-Security-Policy Bypass - HERE API | []  |  |  |  | dast/vulnerabilities/xss/csp-bypass/here-api-csp-bypass.yaml#L1
+hikvision-cam-info-exposure | Hikvision IP Camera - Info Exposure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/iot/hikvision-cam-info-exposure.yaml#L1
+hmc-hybris-panel | Hybris Management Console Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/hmc-hybris-panel.yaml#L1
+honeywell-web-controller | Honeywell Excel Web Control Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/honeywell-web-controller.yaml#L1
+hp-blade-system | HP BladeSystem Onboard Administrator Panel - Detector | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/hp-blade-admin-detect.yaml#L1
+hsforms-csp-bypass | Content-Security-Policy Bypass - HSForms | []  |  |  |  | dast/vulnerabilities/xss/csp-bypass/hsforms-csp-bypass.yaml#L1
+huawei-hg255s-lfi | Huawei HG255s - Local File Inclusion | [23] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/huawei/huawei-hg255s-lfi.yaml#L1
+huggingface-tei-tgi-detect | HuggingFace TEI & TGI - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/huggingface-tei-tgi-detect.yaml#L1
+hyperv-enhanced-session-mode-enabled | Hyper-V Enhanced Session Mode Enabled | []  |  | code |  | code/windows/audit/hyperv-enhanced-session-mode-enabled.yaml#L1
+ibm-cloud-bucket-exposure | IBM Cloud Object Storage - Bucket Exposure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/ibm/ibm-cloud-bucket-exposure.yaml#L1
+ibm-odm-panel | IBM Operational Decision Manager Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/ibm/ibm-odm-panel.yaml#L1
+icedid | IcedID Infrastructure - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | ssl/c2/icedid.yaml#L1
+identity-services-engine | Cisco Identity Services Engine Admin Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/identity-services-engine.yaml#L1
+ilovegrowingmarijuana | Ilovegrowingmarijuana User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/ilovegrowingmarijuana.yaml#L1
+improper-certificate-validation | Android Improper Certificate Validation - Detect | [200] field |  | file |  | file/android/certificate-validation.yaml#L1
+influxdb-version-detect | InfluxDB Version Information - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/influxdb-version-detect.yaml#L1
+insecure-powershell-execution-policy | Insecure PowerShell Execution Policy - Detect | []  |  | code |  | code/windows/audit/insecure-powershell-execution-policy.yaml#L1
+intellian-aptus-panel | Intellian Aptus Web Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/intellian-aptus-panel.yaml#L1
+invoiceplane-detect | InvoicePlane - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/invoiceplane-detect.yaml#L1
+irisnext-panel | IRISNext Login Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/irisnext-panel.yaml#L1
+itflow-unfinished-installation | ITFlow Unfinished Installation | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/installer/itflow-unfinished-installation.yaml#L1
+jamf-login | Jamf Pro Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/jamf-login.yaml#L1
+jboss-admin-console-panel | JBoss AS/EAP Admin Console - Panel | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/jboss/jboss-admin-console-panel.yaml#L1
+jeeplus-cms-resetpassword-sqli | JeePlus CMS - SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/other/jeeplus-cms-resetpassword-sqli.yaml#L1
+jetbrains-datasource | Jetbrains IDE DataSources Config - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/configs/jetbrains-datasources.yaml#L1
+jinhe-oa-c6-upload-lfi | Jinhe OA_C6_UploadFileDownLoadnew - Arbitrary File Read | [23 73] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/jinhe/jinhe-oa-c6-upload-lfi.yaml#L1
+jitsi-meet-log4j-rce | Jitsi Meet - Remote Code Execution (Apache Log4j) | [77] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/other/jitsi-meet-log4j-rce.yaml#L1
+joomla-com-fabrik-lfi | Joomla! com_fabrik 3.9.11 - Local File Inclusion | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/joomla/joomla-com-fabrik-lfi.yaml#L1
+joomla-solidres-xss | Joomla Solidres 2.13.3 - Cross-Site Scripting | [79 83] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/joomla/joomla-solidres-xss.yaml#L1
+juniper-panel | Juniper J-Web Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/juniper-panel.yaml#L1
+k8s-controller-manager-bind-address | Ensure kube-controller-manager --bind-address is set to localhost | []  |  | code |  | cloud/kubernetes/security-compliance/k8s-controller-manager-bind-address.yaml#L1
+k8s-privileged-containers | Privileged Containers Found in Deployments | []  |  | code |  | cloud/kubernetes/deployments/k8s-privileged-container.yaml#L1
+kafka-center-login | Apache Kafka Control Center Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/kafka-center-login.yaml#L1
+kaseya-vsa-login-panel | Kaseya VSA - Login Panel | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/kaseya-vsa-login-panel.yaml#L1
+kerio-connect-client | Kerio Connect Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/kerio-connect-client.yaml#L1
+kibana-panel | Kibana Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/kibana-panel.yaml#L1
+klr300n-install | KLR 300N Router - Exposed Installation | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/installer/klr300n-installer.yaml#L1
+konga-panel | Konga Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/konga-panel.yaml#L1
+kubelet-healthz | Kubelet Healthz | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/kubernetes/kubelet/kubelet-healthz.yaml#L1
+kubernetes-version | Kubernetes Version Exposure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/kubernetes/kubernetes-version.yaml#L1
+landray-eis-sqli | Landray EIS - SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/landray/landray-eis-sqli.yaml#L1
+laravel-debug-error | Larvel Debug Method Enabled | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/laravel-debug-error.yaml#L1
+latemodel-restoration-phish | Late Model Restoration phishing Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/osint/phishing/latemodel-restoration-phish.yaml#L1
+lenovo-fp-panel | Lenovo Fan Power Controller Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/lenovo-fp-panel.yaml#L1
+libretoothgr-mastodon-instance | Libretooth.gr (Mastodon Instance) User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/libretoothgr-mastodon-instance.yaml#L1
+limesurvey-detect | LimeSurvey Survey Software - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/limesurvey-detect.yaml#L1
+linktree | Linktree User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/linktree.yaml#L1
+linux-root-remote-login | Linux Root Remote Login Enabled - Misconfig | []  |  |  |  | code/linux/audit/linux-root-remote-login.yaml#L1
+lizmap-detect | Lizmap - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/lizmap-detect.yaml#L1
+locky-ransomware-hash | Locky Ransomware Hash - Detect | []  |  | file |  | file/malware/hash/locky-ransomware-hash.yaml#L1
+lotus-domino-version | Lotus Domino Version Extractor | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/lotus-domino-version.yaml#L1
+luci-login-detection | LuCi Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/luci-login-detection.yaml#L1
+macgyver-malware | MacGyver.cap Malware - Detect | []  |  | file |  | file/malware/macgyver-malware.yaml#L1
+magento-downloader-fpd | Magento Downloader - Full Path Disclosure | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/magento/magento-downloader-fpd.yaml#L1
+mailchimp-api-key | Mailchimp API Key | []  |  | file |  | file/keys/mailchimp-api.yaml#L1
+malwarebytes-phish | malwarebytes phishing Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/osint/phishing/malwarebytes-phish.yaml#L1
+manageengine-supportcenter | ZOHO ManageEngine SupportCenter Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/zoho/manageengine-supportcenter.yaml#L1
+martech | Martech User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/martech.yaml#L1
+mastodon-tootcommunity | Mastodon-Toot.Community User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/mastodon-tootcommunity.yaml#L1
+maverick-ssh-detect | Maverick SSH Service - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | network/detection/maverick-ssh-detect.yaml#L1
+mealie-panel | Mealie Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/mealie-panel.yaml#L1
+memtracker-exposure | MemTracker - Exposure | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/memtracker-exposure.yaml#L1
+metadata-service-openstack | Openstack Metadata Service Check | [441] field |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/proxy/metadata-openstack.yaml#L1
+mfiles-web-detect | M-Files Web Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/mfiles-web-detect.yaml#L1
+microsoft-sharepoint-detect | Microsoft SharePoint Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/microsoft/microsoft-sharepoint-detect.yaml#L1
+minds | Minds User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/minds.yaml#L1
+mintme | Mintme User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/mintme.yaml#L1
+mitmweb-unauth | mitmweb - Unauthenticated Web Interface Access | [306] field |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/mitmweb-unauth.yaml#L1
+mobiproxy-dashboard | MobiProxy Dashboard - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/mobiproxy-dashboard.yaml#L1
+mongod-exposure | MongoD Server - Exposure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/mongod-exposure.yaml#L1
+moodle-changelog | Moodle Changelog File Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/miscellaneous/moodle-changelog.yaml#L1
+mpsec-isg1000-panel | MPSec ISG1000 Security Gateway Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/mpsec-isg1000-panel.yaml#L1
+mullvad-phish | Mullvad VPN phishing Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/osint/phishing/mullvad-phish.yaml#L1
+mylittlebackup-panel | myLittleBackup Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/mylittlebackup-panel.yaml#L1
+mystic-stealer | Mystic Stealer Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/c2/mystic-stealer.yaml#L1
+nagios-logserver-installer | Nagios Log Server - Install | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/installer/nagios-logserver-installer.yaml#L1
+nationstates-nation | NationStates Nation User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/nationstates-nation.yaml#L1
+neobox-panel | Neobox Web Server Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/neobox-panel.yaml#L1
+netdisk-ftp-detect | NET Disk FTP Service - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | network/detection/ftp/netdisk-ftp-detect.yaml#L1
+netman-default-login | Riello UPS NetMan 204 Network Card - Default Login | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/default-logins/riello/netman-default-login.yaml#L1
+network-camera-detect | Various Online Devices Detection (Network Camera) | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/iot/network-camera-detect.yaml#L1
+newrelic-pixie-deploykey | New Relic Pixie Deploy Key | []  |  | file |  | file/keys/newrelic/newrelic-pixie-deploykey.yaml#L1
+nexus-default-login | Nexus Default Login | [522] field |  | default,headless,code,self-contained,global-matchers,file |  | http/default-logins/nexus/nexus-default-login.yaml#L1
+nginx-status-403-bypass | Nginx Status Page - 403 Bypass | [22] field |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/nginx/nginx-status-403-bypass.yaml#L1
+nis-client | Ensure NIS Client is Not Installed | []  |  |  |  | code/linux/audit/nis-client.yaml#L1
+nodejs-framework-exceptions | Node.js Framework Exceptions | []  |  | file |  | file/logs/nodejs-framework-exceptions.yaml#L1
+nozomi-panel | Nozomi Guardian Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/nozomi-panel.yaml#L1
+nsq-admin-panel | NSQ Admin Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/nsq-admin-panel.yaml#L1
+nuuo-network-login | NUUO Network Video Recorder Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/iot/nuuo-network-login.yaml#L1
+obsidian-phish | Obsidian phishing Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/osint/phishing/obsidian-phish.yaml#L1
+odoo-xss | Odoo - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/odoo-xss.yaml#L1
+okta-api-token | Okta API Token | [522 540] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/tokens/okta/okta-api-token.yaml#L1
+onedev-panel | OneDev Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/onedev-panel.yaml#L1
+open-proxy-portscan | Open Proxy to Ports on the Proxy's localhost Interface | [441 918] field |  |  |  | http/misconfiguration/proxy/open-proxy-portscan.yaml#L1
+openbas-detect | OpenBAS - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/openbas-detect.yaml#L1
+opendatasoft-docs-csp-bypass | Content-Security-Policy Bypass - Opendatasoft Docs | []  |  |  |  | dast/vulnerabilities/xss/csp-bypass/opendatasoft-docs-csp-bypass.yaml#L1
+openmetadata-admin-userenum | OpenMetadata - Admin User Enumeration | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/configs/openmetadata-admin-userenum.yaml#L1
+opensearch-dashboard-panel | OpenSearch Dashboard Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/opensearch-dashboard-panel.yaml#L1
+opentext-contentserver-panel | OpenText Content Server Login Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/opentext-contentserver-panel.yaml#L1
+operations-automation-default-page | Operations Automation Default Page | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/operations-automation-default-page.yaml#L1
+oracle-dbass-detect | Oracle DBaaS Monitor Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/oracle/oracle-dbass-detect.yaml#L1
+oracle-siebel-xss | Oracle Siebel Loyalty 8.1 - Cross-Site Scripting | [80] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/oracle/oracle-siebel-xss.yaml#L1
+osasi-default-login | OSASI PLC - Default Login | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/default-logins/osasi/osasi-default-login.yaml#L1
+overstock-phish | Overstock phishing Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/osint/phishing/overstock-phish.yaml#L1
+pagekit-installer | Pagekit Installer Exposure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/installer/pagekit-installer.yaml#L1
+pantheon-takeover | Pantheon Takeover Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/takeovers/pantheon-takeover.yaml#L1
+parseable-detect | Parseable - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/parseable-detect.yaml#L1
+password-policy-reuse-enabled | RAM Password Policy Reuse - Enabled | []  |  | code |  | cloud/alibaba/ram/password-policy-reuse-enabled.yaml#L1
+pbootcms-database-file-download | PbootCMS 2.0.7 - SQL Injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/other/pbootcms-database-file-download.yaml#L1
+peing | Peing User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/peing.yaml#L1
+periscope | Periscope User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/periscope.yaml#L1
+pgsql-default-db | Postgresql Default Database - Enumeration | []  |  | default,headless,code,self-contained,global-matchers,file |  | javascript/enumeration/pgsql/pgsql-default-db.yaml#L1
+photo-gallery-xss | Photo Gallery < 1.7.1 - Cross-Site Scripting | [80] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/wordpress/photo-gallery-xss.yaml#L1
+php-scanner | PHP Scanner | []  |  | file |  | file/php/php-scanner.yaml#L1
+phpmyadmin-default-login | phpMyAdmin - Default Login | [522] field |  | default,headless,code,self-contained,global-matchers,file |  | http/default-logins/phpmyadmin/phpmyadmin-default-login.yaml#L1
+pi-hole-panel | Pi-hole Login Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/pi-hole-detect.yaml#L1
+pinkbike | PinkBike User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/pinkbike.yaml#L1
+plaintext-passwords-in-memory | Plaintext Passwords Stored in Memory | []  |  | code |  | code/windows/audit/plaintext-passwords-in-memory.yaml#L1
+pluxml-detect | PluXml - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/pluxml-detect.yaml#L1
+poll-everywhere | Poll Everywhere User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/poll-everywhere.yaml#L1
+portal-api-ssrf | Portal API - Server Side Request Forgery | [918] field |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/portal-api-ssrf.yaml#L1
+posthog-rum-detect | PostHog Browser RUM - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/posthog-rum-detect.yaml#L1
+powershell-default-login | PowerShell Universal - Default Login | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/default-logins/powershell/powershell-default-login.yaml#L1
+printers-info-leak | Unauthorized Printer Access | []  |  | default,headless,code,self-contained,global-matchers,file |  | network/misconfig/printers-info-leak.yaml#L1
+privesc-dash | Dash - Privilege Escalation | []  |  |  |  | code/privilege-escalation/linux/binary/privesc-dash.yaml#L1
+privesc-nawk | nawk - Privilege Escalation | []  |  |  |  | code/privilege-escalation/linux/binary/privesc-nawk.yaml#L1
+privesc-softlimit | softlimit - Privilege Escalation | []  |  |  |  | code/privilege-escalation/linux/binary/privesc-softlimit.yaml#L1
+privesc-zsh | Zsh - Privilege Escalation | []  |  |  |  | code/privilege-escalation/linux/binary/privesc-zsh.yaml#L1
+prometheus-config | Prometheus Config API Endpoint Discovery | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/prometheus/prometheus-config.yaml#L1
+prototype-pollution-check | Prototype Pollution Check | []  |  | headless |  | headless/prototype-pollution-check.yaml#L1
+public | Public User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/public.yaml#L1
+puppetserver-detect | Puppetserver Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/puppetserver-detect.yaml#L1
+pyramid-debug-toolbar | Pyramid Debug Toolbar | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/logs/pyramid-debug-toolbar.yaml#L1
+qihang-media-disclosure | QiHang Media Web Digital Signage 3.0.9 - Cleartext Credentials Disclosure | [522] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/other/qihang-media-disclosure.yaml#L1
+quay-detect | Quay - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/quay-detect.yaml#L1
+racksnet-login | Racksnet Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/racksnet-login.yaml#L1
+rancher-default-login | Rancher Default Login | [522] field |  | default,headless,code,self-contained,global-matchers,file |  | http/default-logins/rancher/rancher-default-login.yaml#L1
+rconfig-default-login | rConfig - Default Login | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/default-logins/rconfig-default-login.yaml#L1
+rds-event-sub-enable | RDS Event Subscription Not Enabled | []  |  | code |  | cloud/aws/rds/rds-event-sub-enable.yaml#L1
+readme-md | README.md file disclosure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/files/readme-md.yaml#L1
+reddit-phish | reddit phishing Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/osint/phishing/reddit-phish.yaml#L1
+redmine-issues-exposure | Redmine Issues - Exposure | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/files/redmine-issues-exposure.yaml#L1
+remote-desktop-enabled-non-server | Remote Desktop Enabled on Non-Server OS | []  |  | code |  | code/windows/audit/remote-desktop-enabled-non-server.yaml#L1
+residential-gateway-login | Residential Gateway Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/residential-gateway-login.yaml#L1
+revolut-phish | Revolut phishing Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/osint/phishing/revolut-phish.yaml#L1
+robinhood-phish | Robinhood phishing Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/osint/phishing/robinhood-phish.yaml#L1
+rollup-js-config | Rollup.js Configuration - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/configs/rollup-js-config.yaml#L1
+rpc-udp-detect | RPC Portmapper (UDP) - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | javascript/udp/detection/rpc-udp-detect.yaml#L1
+ruby-on-rails-framework-exceptions | Ruby on Rails Framework Exceptions | []  |  | file |  | file/logs/ruby-on-rails-framework-exceptions.yaml#L1
+ruijie-nmc-sync-rce | Ruijie RG-UAC nmc_sync.php - Remote Code Execution | [78] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/ruijie/ruijie-nmc-sync-rce.yaml#L1
+s3-access-logging | S3 Bucket - Access Logging Not Enabled | []  |  | code |  | cloud/aws/s3/s3-access-logging.yaml#L1
+sabnzbd-unauth-access | SABnzbd - Unauthenticated Web Interface Access | [306] field |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/sabnzbd/sabnzbd-unauth-access.yaml#L1
+salon24 | Salon24 User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/salon24.yaml#L1
+sangfor-ba-rce | Sangfor BA - Remote Code Execution | [78] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/sangfor/sangfor-ba-rce.yaml#L1
+sap-getinstanceproperties-disclosure | SAPControl Webmethods - Disclosure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/sap/sap-getinstanceproperties-disclosure.yaml#L1
+sap-router | SAPRouter Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | network/detection/sap-router.yaml#L1
+sauter-login | Sauter moduWeb Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/sauter-login.yaml#L1
+scp-admin | Fortinet Admin-SCP Disabled - Detect | [200] field |  | file |  | file/audit/fortigate/scp-admin.yaml#L1
+seamless-phish | Seamless phishing Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/osint/phishing/seamless-phish.yaml#L1
+secure-boot-disabled | Secure Boot Not Enabled | []  |  | code |  | code/windows/audit/secure-boot-disabled.yaml#L1
+seeyon-oa-log4j-rce | Seeyon OA (Log4j) - Remote Code Execution | [77] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/other/seeyon-oa-log4j-rce.yaml#L1
+sendbird-access-id | SendBird Access ID | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/tokens/sendbird/sendbird-access-id.yaml#L1
+seoclerks | SEOClerks User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/seoclerks.yaml#L1
+servicenow-panel | ServiceNow Login Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/servicenow-panel.yaml#L1
+sgp-login-panel | SGP Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/sgp-login-panel.yaml#L1
+sharpext-malware-hash | Sharpext Malware Hash - Detect | []  |  | file |  | file/malware/hash/sharpext-malware-hash.yaml#L1
+shopfast-detect | ShopFast - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/shopfast-detect.yaml#L1
+shopware-installer | Shopware Installer | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/installer/shopware-installer.yaml#L1
+siemens-logo8-panel | Siemens Logo! 8 Web - Panel | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/iot/siemens-logo8-panel.yaml#L1
+sip-disabled | macOS System Integrity Protection (SIP) Disabled | []  |  |  |  | code/macos/audit/sip-disabled.yaml#L1
+sky-phish | sky phishing Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/osint/phishing/sky-phish.yaml#L1
+slack-user-token | Slack User token disclosure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/tokens/slack/slack-user-token.yaml#L1
+smartermail-panel | SmarterMail Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/smartermail-panel.yaml#L1
+smb2-capabilities | smb2-capabilities - Enumeration | []  |  | default,headless,code,self-contained,global-matchers,file |  | javascript/enumeration/smb/smb2-capabilities.yaml#L1
+snapchat-phish | Snapchat phishing Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/osint/phishing/snapchat-phish.yaml#L1
+social-msdn | Social msdn User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/social-msdn.yaml#L1
+solarview-compact-panel | SolarView Compact Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/solarview-compact-panel.yaml#L1
+sonarqube-public-projects | Sonarqube with public projects | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/sonarqube-public-projects.yaml#L1
+soplanning-default-login | SOPlanning - Default Login | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/default-logins/soplanning/soplanning-default-login.yaml#L1
+spf-record-detect | SPF Record - Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | dns/spf-record-detect.yaml#L1
+spoofable-spf-records-ptr | Spoofable SPF Records with PTR Mechanism | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | dns/spoofable-spf-records-ptr.yaml#L1
+springboot-configprops | Detect Springboot Configprops Actuator | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/springboot/springboot-configprops.yaml#L1
+springboot-metrics | Springboot Actuator Metrics - Exposure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/springboot/springboot-metrics.yaml#L1
+sqs-queue-exposed | SQS Queue Exposed | []  |  | code |  | cloud/aws/sqs/sqs-queue-exposed.yaml#L1
+ssh-auth-methods | SSH Auth Methods - Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | javascript/detection/ssh-auth-methods.yaml#L1
+ssl-network-extender | CheckPoint SSL Network Extender Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/checkpoint/ssl-network-extender.yaml#L1
+star-printer-default-login | Star Micronics TSP100III Printer - Default Login | [1392] field |  | default,headless,code,self-contained,global-matchers,file |  | http/default-logins/starmicronics/star-printer-default-login.yaml#L1
+stirling-pdf-panel | Stirling PDF Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/stirling-pdf-panel.yaml#L1
+stripe-phish | Stripe phishing Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/osint/phishing/stripe-phish.yaml#L1
+substack | substack.com User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/substack.yaml#L1
+suntrust-phish | SunTrust phishing Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/osint/phishing/suntrust-phish.yaml#L1
+suspicious-sql-error-messages | SQL - Error Messages | [89] field |  | file |  | file/logs/suspicious-sql-error-messages.yaml#L1
+symantec-phishing-panel | Symantec Phishing Readiness Platform Console | []  |  | code,self-contained |  | http/exposed-panels/symantec/symantec-phishing-panel.yaml#L1
+synnefo-admin-panel | Synnefo Admin Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/synnefo-admin-panel.yaml#L1
+taiga-detect | Taiga - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/taiga-detect.yaml#L1
+tasmoadmin-detect | TasmoAdmin - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/tasmoadmin-detect.yaml#L1
+teamspeak3-detect | TeamSpeak 3 ServerQuery Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | network/detection/teamspeak3-detect.yaml#L1
+telegram-bot-token | Telegram Bot Token | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/tokens/telegram/telegram-bot-token.yaml#L1
+tenda-web-master | Tenda Web Master Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/tenda-web-master.yaml#L1
+thanos-prometheus-exposure | Thanos Prometheus Setup - Exposure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/thanos-prometheus-exposure.yaml#L1
+thinkphp-5023-rce | ThinkPHP 5.0.23 - Remote Code Execution | [95 470] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/thinkphp/thinkphp-5023-rce.yaml#L1
+ticket-master-phish | ticket master phishing Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/osint/phishing/ticketmaster-phish.yaml#L1
+tiny-file-manager-unauth | Tiny File Manager - Unauthorized Access | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/tiny-file-manager-unauth.yaml#L1
+tolgee-api-anonymous | Tolgee API - Misconfiguration Anonymous Access | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/tolgee-api-anonymous.yaml#L1
+tongda-report-func-sqli | Tongda OA v11.6 report_bi.func.php - SQL injection | [89] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/tongda/tongda-report-func-sqli.yaml#L1
+torrent-magnet-detect | Torrent Magnet - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/miscellaneous/torrent-website-detect.yaml#L1
+trace-axd-expose | ASP.NET Trace.AXD - Exposure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/logs/trace-axd-expose.yaml#L1
+trello | Trello User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/trello.yaml#L1
+trust-center-detect | Trust Center Page - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/miscellaneous/trust-center-detect.yaml#L1
+twig-php-ssti | Twig PHP <2.4.4 template engine - SSTI | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/other/twig-php-ssti.yaml#L1
+twitter-secret | Twitter Secret Key | []  |  | file |  | file/keys/twitter/twitter-secret.yaml#L1
+typo3-directory-listing | Typo3 Directory Listing | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/typo3-directory-listing.yaml#L1
+uisp-fiber-panel | UISP Fiber Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/uisp-fiber-panel.yaml#L1
+unauth-axyom-network-manager | Unauthenticated Axyom Network Manager | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/unauth-axyom-network-manager.yaml#L1
+unauth-mulesoft-dataweave | MuleSoft DataWeave Interactive Learning Environment - Unauthenticated Access | [94] field |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/unauth-mulesoft-dataweave.yaml#L1
+unauthenticated-glances | Glances Unauthenticated Panel | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/unauthenticated-glances.yaml#L1
+unencrypted-file-sharing-enabled | Unencrypted File Sharing Enabled | []  |  | code |  | code/windows/audit/unencrypted-file-sharing-enabled.yaml#L1
+unleash-panel | Unleash Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/unleash-panel.yaml#L1
+ups-network-lfi | UPS Network Management Card 4 Path Traversal | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/other/ups-network-lfi.yaml#L1
+uservoice-takeover | Uservoice Takeover Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/takeovers/uservoice-takeover.yaml#L1
+vault-service-token | Vault Service Token | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/tokens/vault/vault-service-token.yaml#L1
+verba-panel | Verba (The Golden RAGtriever) Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/verba-panel.yaml#L1
+vertex-malware | Vertex Malware - Detect | []  |  | file |  | file/malware/vertex-malware.yaml#L1
+vince-panel | Vince Login Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/vince-panel.yaml#L1
+vivino | Vivino User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/vivino.yaml#L1
+vmware-horizon-daas | Desktop Portal VMware Horizon DaaS Trade Platform | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/vmware-horizon-daas.yaml#L1
+vodafone-voxui-panel | Vodafone Vox UI Login Panel - Detect | [200] field |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/vodafone-voxui-panel.yaml#L1
+vscode-launch | Visual Studio Code launch.json Exposure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposures/files/vscode-launch.yaml#L1
+waf-fuzz | WAF Fuzzing | [200] field |  |  |  | http/fuzzing/waf-fuzz.yaml#L1
+wanhuoa-downloadservlet-lfi | Wanhu OA DownloadServlet - Remote File Disclosure | [23 73] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/wanhu/wanhuoa-downloadservlet-lfi.yaml#L1
+wd-mycloud-panel | WD My Cloud Panel - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/wd-mycloud-panel.yaml#L1
+weaver-group-xml-sqli | OA E-Office group_xml.php - SQL Injection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/weaver/weaver-group-xml-sqli.yaml#L1
+webalizer-statistics | Webalizer Statistics Information Disclosure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/webalizer-statistics.yaml#L1
+weblogic-weak-login | WebLogic Default Login | [522] field |  | default,headless,code,self-contained,global-matchers,file |  | http/default-logins/weblogic/weblogic-weak-login.yaml#L1
+webtrees-install | WebTrees Exposed Installation | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/installer/webtrees-install.yaml#L1
+weheartit | Weheartit User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/weheartit.yaml#L1
+whodb-detect | WhoDB - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/whodb-detect.yaml#L1
+windows-administrative-shares-enabled | Administrative Shares Enabled | []  |  | code |  | code/windows/audit/windows-administrative-shares-enabled.yaml#L1
+windows-unsigned-drivers-allowed | Installation of Unsigned Drivers Allowed | []  |  | code |  | code/windows/audit/windows-unsigned-drivers-allowed.yaml#L1
+wise-phish | Wise phishing Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/osint/phishing/wise-phish.yaml#L1
+wooyun-path-traversal | Wooyun - Local File Inclusion | [23 73] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/yonyou/wooyun-path-traversal.yaml#L1
+wordpress-antispam-bee | Antispam Bee Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/wordpress/plugins/antispam-bee.yaml#L1
+wordpress-click-to-chat-for-whatsapp | Click to Chat – HoliThemes Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/wordpress/plugins/click-to-chat-for-whatsapp.yaml#L1
+wordpress-custom-post-type-ui | Custom Post Type UI Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/wordpress/plugins/custom-post-type-ui.yaml#L1
+wordpress-elementor-plugin-listing | WordPress Elementor Plugin Directory Listing | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/wordpress/wordpress-elementor-plugin-listing.yaml#L1
+wordpress-ga-google-analytics | GA Google Analytics – Connect Google Analytics to WordPress Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/wordpress/plugins/ga-google-analytics.yaml#L1
+wordpress-hostinger | Hostinger Tools Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/wordpress/plugins/hostinger.yaml#L1
+wordpress-limit-login-attempts-reloaded | Limit Login Attempts Reloaded – Login Security, Brute Force Protection, Firewall Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/wordpress/plugins/limit-login-attempts-reloaded.yaml#L1
+wordpress-nextend-facebook-connect | Nextend Social Login and Register Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/wordpress/plugins/nextend-facebook-connect.yaml#L1
+wordpress-popup-builder | Popup Builder – Create highly converting, mobile friendly marketing popups. Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/wordpress/plugins/popup-builder.yaml#L1
+wordpress-sg-cachepress | Speed Optimizer – The All-In-One Performance-Boosting Plugin Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/wordpress/plugins/sg-cachepress.yaml#L1
+wordpress-sucuri-scanner | Sucuri Security – Auditing, Malware Scanner and Security Hardening Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/wordpress/plugins/sucuri-scanner.yaml#L1
+wordpress-unyson | Unyson Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/wordpress/plugins/unyson.yaml#L1
+wordpress-woocommerce-legacy-rest-api | WooCommerce Legacy REST API Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/wordpress/plugins/woocommerce-legacy-rest-api.yaml#L1
+wordpress-wp-mail-logging | WP Mail Logging Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/wordpress/plugins/wp-mail-logging.yaml#L1
+wordpress-wpvivid-backuprestore | Migration, Backup, Staging – WPvivid Backup & Migration Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/wordpress/plugins/wpvivid-backuprestore.yaml#L1
+wp-adaptive-xss | WordPress Adaptive Images < 0.6.69 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/wordpress/wp-adaptive-xss.yaml#L1
+wp-bbpress-fpd | WordPress bbPress Plugin - Full Path Disclosure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/wordpress/wp-bbpress-fpd.yaml#L1
+wp-duplicate-post-fpd | Duplicate Post - Full Path Disclosure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/wordpress/wp-duplicate-post-fpd.yaml#L1
+wp-googlemp3-lfi | WordPress Plugin CodeArt Google MP3 Player - File Disclosure Download | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/wordpress/wp-googlemp3-lfi.yaml#L1
+wp-jetpack-ssrf | Wordpress Jetpack plugin - Server Side Request Forgery | [99 918] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/wordpress/wp-jetpack-ssrf.yaml#L1
+wp-ninja-tables-lfi | Ninja Tables <4.1.9 - Unauthenticated Arbitrary File Read | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/wordpress/wp-ninja-tables-lfi.yaml#L1
+wp-responsive-fpd | WordPress Coming Soon Page - Full Path Disclosure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/wordpress/wp-responsive-fpd.yaml#L1
+wp-svg-support-fpd | WordPress SVG Support - Full Path Disclosure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/wordpress/wp-svg-support-fpd.yaml#L1
+wp-w3-total-cache-fpd | WordPress W3 Total Cache - Full Path Disclosure | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/misconfiguration/wordpress/wp-w3-total-cache-fpd.yaml#L1
+wpml-multilingual-cms-xss | WordPress WPML Multilingual CMS < 4.6.1 - Cross-Site Scripting | [79] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/wordpress/wpml-multilingual-cms-xss.yaml#L1
+wyse-devicegroup-register | Dell Wyse Management Suite - Unauthenticated Device Registration | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/other/wyse-devicegroup-register.yaml#L1
+xenforo-detect | XenForo Forum Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/xenforo-detect.yaml#L1
+xing | Xing User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/xing.yaml#L1
+xvideos-models | XVIDEOS-models User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/xvideos-models.yaml#L1
+yandex-st-csp-bypass | Content-Security-Policy Bypass - Yandex ST | []  |  |  |  | dast/vulnerabilities/xss/csp-bypass/yandex-st-csp-bypass.yaml#L1
+yeswiki-reflected-xss | YesWiki - Cross-Site Scripting | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/yeswiki/yeswiki-reflected-xss.yaml#L1
+yonyou-u8-crm-fileupload | UFIDA U8-CRM getemaildata - Arbitary File Upload | [434] field |  | default,headless,code,self-contained,global-matchers,file |  | http/vulnerabilities/yonyou/yonyou-u8-crm-fileupload.yaml#L1
+ytimg-s-csp-bypass | Content-Security-Policy Bypass - YTImg S | []  |  |  |  | dast/vulnerabilities/xss/csp-bypass/ytimg-s-csp-bypass.yaml#L1
+zbiornik | Zbiornik User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/zbiornik.yaml#L1
+zenko-cloudserver-detect | Zenko CloudServer - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/zenko-cloudserver-detect.yaml#L1
+zigbee2mqtt-detect | Zigbee2MQTT - Detect | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/technologies/zigbee2mqtt-detect.yaml#L1
+zomato | Zomato User Name Information - Detect | [200] field |  | code,self-contained |  | http/osint/user-enumeration/zomato.yaml#L1
+zyxel-vsg1432b101-login | Zyxel VSG1432-B101 - Login Detection | []  |  | default,headless,code,self-contained,global-matchers,file |  | http/exposed-panels/zyxel/zyxel-vsg1432b101-login.yaml#L1

@@ -1,0 +1,612 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/synt0x-lab/rulemapx/schema/rulemapx-1.3.0.json",
+  "title": "RuleMapX dataset (rulemapx.json)",
+  "description": "Which rule of which version of a security tool claims to detect which CWE. One record per rule and tool version. rulemapx.json has only the newest version of every tool; every version has a file of its own, <tool>-<version>.json, in the same format.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "datasetVersion",
+    "generatedAt",
+    "tools",
+    "cweCatalog",
+    "records"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": "1.3.0",
+      "description": "A file is valid only against the schema of its own version."
+    },
+    "datasetVersion": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+(-[0-9A-Za-z.-]+)?$",
+      "description": "Semantic version of the dataset release."
+    },
+    "generatedAt": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the file was built."
+    },
+    "tools": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/tool"
+      }
+    },
+    "cweCatalog": {
+      "$ref": "#/$defs/cweCatalog"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/record"
+      }
+    }
+  },
+  "$defs": {
+    "tool": {
+      "type": "object",
+      "required": [
+        "tool",
+        "toolVersion",
+        "defaultConfiguration",
+        "configurations",
+        "sources",
+        "recordCount"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "tool": {
+          "enum": [
+            "codeql",
+            "gosec",
+            "bandit",
+            "zap",
+            "nuclei"
+          ]
+        },
+        "toolVersion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "defaultConfiguration": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "The configuration the tool uses when the user selects none. A fact about the tool, not a recommendation."
+        },
+        "configurations": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/toolConfiguration"
+          },
+          "description": "The configurations of the records, in the same order, with what the dataset lacks for each."
+        },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/toolSource"
+          },
+          "description": "Every pinned repository the records depend on. Several when rules and engine are released separately."
+        },
+        "recordCount": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "record": {
+      "type": "object",
+      "required": [
+        "id",
+        "tool",
+        "toolVersion",
+        "ruleId",
+        "ruleName",
+        "languages",
+        "cwe",
+        "cweOrigin",
+        "configurations",
+        "maturity",
+        "anomalies",
+        "source",
+        "extractedAt",
+        "adapterVersion"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "<tool>:<ruleId>. The same rule has the same id in every tool version; id and toolVersion together are unique."
+        },
+        "tool": {
+          "enum": [
+            "codeql",
+            "gosec",
+            "bandit",
+            "zap",
+            "nuclei"
+          ]
+        },
+        "toolVersion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ruleId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ruleName": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The tool's own short label of the rule."
+        },
+        "languages": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Empty where a language does not apply."
+        },
+        "cwe": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "description": "The CWEs exactly as the tool's source states them."
+        },
+        "cweOrigin": {
+          "enum": [
+            "tag",
+            "map",
+            "field",
+            null
+          ],
+          "description": "How the source states the CWEs: a tag on the rule, a table, or a field of the rule. Null when cwe is empty."
+        },
+        "configurations": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/configuration"
+          },
+          "description": "All configurations of the tool version, the same list in every record."
+        },
+        "maturity": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "The tool's own maturity label, if it has one."
+        },
+        "anomalies": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/anomaly"
+          },
+          "description": "Places where the tool's own source contradicts itself about a CWE of the record. They never change cwe."
+        },
+        "source": {
+          "type": "object",
+          "required": [
+            "repo",
+            "ref",
+            "commit",
+            "path",
+            "url"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "repo": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://"
+            },
+            "ref": {
+              "type": "string",
+              "minLength": 1
+            },
+            "commit": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{40}$"
+            },
+            "path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "url": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://",
+              "description": "Permalink to the rule at the commit."
+            }
+          }
+        },
+        "extractedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "When this tool version was first extracted. Unchanged as long as the pinned source is."
+        },
+        "adapterVersion": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "anomaly": {
+      "type": "object",
+      "required": [
+        "code",
+        "cwe",
+        "detail",
+        "evidence"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "$ref": "#/$defs/anomalyCode"
+        },
+        "cwe": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "The CWE of the record this is about."
+        },
+        "detail": {
+          "type": "string",
+          "minLength": 1,
+          "description": "One sentence for people. Its wording may change; use code."
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "description": "Versioned links that show it."
+        }
+      }
+    },
+    "anomalyCode": {
+      "description": "Stable: a code keeps its meaning and is not removed or renamed within schema version 1. New codes may be added in a minor version.",
+      "oneOf": [
+        {
+          "const": "cwe-not-emitted",
+          "description": "The tool's source assigns this CWE to the rule, but the tool leaves it out of its findings."
+        }
+      ]
+    },
+    "toolSource": {
+      "type": "object",
+      "required": [
+        "name",
+        "kind",
+        "version",
+        "license",
+        "repo",
+        "ref",
+        "commit"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "For an add-on or a library, the ID the running tool reports for it."
+        },
+        "kind": {
+          "oneOf": [
+            {
+              "const": "tool",
+              "description": "The tool, its engine or its rule set."
+            },
+            {
+              "const": "add-on",
+              "description": "A separately versioned add-on whose rules have records. name and version can be compared with the add-ons of a running tool."
+            },
+            {
+              "const": "library",
+              "description": "An add-on without rules of its own, from whose code some rules inherit a CWE."
+            }
+          ]
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "description": "For an add-on or a library, in the form the running tool reports (ZAP: 84.0.0 for ascanrules-v84). ref has the tag."
+        },
+        "license": {
+          "type": "string",
+          "minLength": 1,
+          "description": "SPDX identifier of the license of the tool's rules."
+        },
+        "repo": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "ref": {
+          "type": "string",
+          "minLength": 1
+        },
+        "commit": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        }
+      }
+    },
+    "configuration": {
+      "type": "object",
+      "description": "Whether the rule runs in a named configuration.",
+      "required": [
+        "name",
+        "included"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Stable per tool."
+        },
+        "included": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Null when it could not be established; reason says why."
+        },
+        "optIn": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The flag, suite or script that selects the configuration. Absent on the tool's default."
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Present exactly when included is null."
+        }
+      },
+      "if": {
+        "properties": {
+          "included": {
+            "type": "null"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "reason"
+        ]
+      },
+      "else": {
+        "not": {
+          "required": [
+            "reason"
+          ]
+        }
+      }
+    },
+    "cweCatalog": {
+      "type": "object",
+      "description": "How MITRE classifies every CWE the records refer to, one entry each. This is MITRE's classification.",
+      "required": [
+        "cweVersion",
+        "url",
+        "sha256",
+        "entries"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "cweVersion": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Version of the MITRE CWE list the entries were taken from."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "description": "MITRE's archive of that version."
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$",
+          "description": "Of the archive."
+        },
+        "entries": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/cweEntry"
+          }
+        }
+      }
+    },
+    "cweEntry": {
+      "type": "object",
+      "required": [
+        "id",
+        "kind",
+        "status",
+        "mappingUsage"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "kind": {
+          "enum": [
+            "weakness",
+            "category",
+            "view",
+            null
+          ],
+          "description": "What the ID is. Null when the list does not have it; then status and mappingUsage are null too."
+        },
+        "status": {
+          "enum": [
+            "Deprecated",
+            "Draft",
+            "Incomplete",
+            "Obsolete",
+            "Stable",
+            "Usable",
+            null
+          ],
+          "description": "Status as MITRE gives it."
+        },
+        "mappingUsage": {
+          "enum": [
+            "Allowed",
+            "Allowed-with-Review",
+            "Discouraged",
+            "Prohibited",
+            null
+          ],
+          "description": "MITRE's advice on mapping to the ID."
+        }
+      },
+      "if": {
+        "properties": {
+          "kind": {
+            "type": "null"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "status": {
+            "type": "null"
+          },
+          "mappingUsage": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "status": {
+            "type": "string"
+          },
+          "mappingUsage": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "toolConfiguration": {
+      "type": "object",
+      "description": "How complete the dataset is for a configuration.",
+      "required": [
+        "name",
+        "gaps"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "gaps": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/gap"
+          },
+          "description": "Components for which the records may not describe what runs in this configuration; code says why. Empty when no gap is known."
+        }
+      }
+    },
+    "gap": {
+      "type": "object",
+      "description": "A component that is missing from the dataset, or whose records may not match a run.",
+      "required": [
+        "component",
+        "code",
+        "detail",
+        "evidence"
+      ],
+      "additionalProperties": false,
+      "if": {
+        "properties": {
+          "code": {
+            "const": "not-extracted"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "alertIds"
+        ]
+      },
+      "else": {
+        "properties": {
+          "alertIds": false
+        }
+      },
+      "properties": {
+        "component": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The tool's own name of the component."
+        },
+        "alertIds": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "The known alert IDs of the component, in the form of ruleId. Present exactly when code is not-extracted. The list may be incomplete: an alert ID without a record has no claim data, whether it is listed or not."
+        },
+        "code": {
+          "$ref": "#/$defs/gapCode"
+        },
+        "detail": {
+          "type": "string",
+          "minLength": 1,
+          "description": "One sentence for people. Its wording may change; use code."
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "description": "Versioned links that show it."
+        }
+      }
+    },
+    "gapCode": {
+      "description": "Stable, under the same rules as anomalyCode.",
+      "oneOf": [
+        {
+          "const": "version-not-pinned",
+          "description": "The tool version does not say which version of the component runs, so there is no reproducible source for its rules. The component has no records and is not in sources; a finding of such a rule has no claim data, which is not the same as no claim."
+        },
+        {
+          "const": "updated-at-runtime",
+          "description": "The configuration updates the component before it runs. The component is in sources and has records, but they describe the version in sources; a run may use a newer one. The gap does not apply to a run that used exactly that version."
+        },
+        {
+          "const": "not-extracted",
+          "description": "The tool version pins the version of the component, but this dataset does not extract its alerts. The component has no records and is not in sources; a finding of it has no claim data, which is not the same as no claim. alertIds lists its known alert IDs."
+        }
+      ]
+    }
+  }
+}

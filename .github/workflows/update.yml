@@ -1,0 +1,120 @@
+# The monthly update. Looks for new tool versions and opens a
+# pull request with what changed; it never merges or releases.
+#
+#   update        reads the new sources and writes the change as a patch. It
+#                 handles text of other projects, so its token can only read.
+#   pull-request  applies the patch, if it touches only the files an update
+#                 may touch, and opens the pull request. It runs no code of
+#                 the patch.
+#
+# An open pull request of an earlier month can hold review work, so it is
+# never overwritten: the run fails until it is merged or closed.
+name: Monthly update
+
+on:
+  schedule:
+    - cron: "17 5 3 * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: monthly-update
+  cancel-in-progress: false
+
+env:
+  GOTOOLCHAIN: local
+
+jobs:
+  update:
+    name: New tool versions
+    # A fork must not open pull requests in its owner's name every month.
+    if: github.repository == 'synt0x-lab/rulemapx' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      news: ${{ steps.update.outputs.news }}
+    steps:
+      - name: No open pull request of an earlier update
+        run: |
+          open=$(gh pr list --repo "$GITHUB_REPOSITORY" --state open --limit 1000 --json number,headRefName,isCrossRepository \
+            --jq '.[] | select((.isCrossRepository | not) and (.headRefName | startswith("monthly-update/"))) | "#\(.number)"')
+          if [ -n "$open" ]; then
+            echo "::error::Merge or close the open update first: $open"
+            exit 1
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/setup
+      - name: Look for new versions and extract them
+        id: update
+        run: |
+          task update
+          grep -E '^news=(true|false)$' bin/update/result.txt >> "$GITHUB_OUTPUT"
+          cat bin/update/summary.md >> "$GITHUB_STEP_SUMMARY"
+          git add --all
+          git diff --cached --binary > bin/update/update.patch
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: update
+          path: bin/update/
+          if-no-files-found: error
+          retention-days: 90
+
+  pull-request:
+    name: Pull request
+    needs: [update]
+    if: needs.update.outputs.news == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write # push the branch
+      pull-requests: write # open the pull request
+      actions: write # start the CI for it
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: update
+          path: ${{ runner.temp }}/update
+      - name: Apply the patch
+        # Golden files of published versions must not change, so only new ones
+        # are allowed.
+        run: |
+          patch="$RUNNER_TEMP/update/update.patch"
+          if [ -s "$patch" ]; then git apply --index "$patch"; fi
+          odd=$(git diff --cached --name-status --no-renames | grep -vE \
+            $'^(M\t(README\\.md|CHANGELOG\\.md|internal/source/releases\\.json)|A\tinternal/build/testdata/[a-z]+-[0-9.]+\\.golden\\.txt)$' || true)
+          if [ -n "$odd" ]; then
+            echo "::error::The update changed files it must not change"
+            echo "$odd"
+            exit 1
+          fi
+      - name: Open the pull request
+        run: |
+          month=$(date -u +%Y-%m)
+          branch="monthly-update/$month-$GITHUB_RUN_ID"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch --create "$branch"
+          # Without a new version in the dataset there is still something to
+          # review, and the branch is the place for it.
+          git commit --allow-empty --message "Monthly update $month"
+          gh auth setup-git
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" --title "Monthly update $month" \
+            --body-file "$RUNNER_TEMP/update/summary.md"
+          # GitHub starts no workflow for a pull request opened with this token.
+          gh workflow run ci.yml --ref "$branch"
+        env:
+          GH_TOKEN: ${{ github.token }}

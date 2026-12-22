@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: If you use RuleMapX, please cite it as below.
+type: dataset
+title: "RuleMapX: which rule of which security tool version claims to detect which CWE"
+abstract: >-
+  An open dataset of the CWE claims of security tools, one record per rule and
+  tool version. Every record is extracted from the tool's own source at a
+  pinned commit and links to it.
+authors:
+  - name: synt0x
+    website: https://synt0x.com
+repository-code: https://github.com/synt0x-lab/rulemapx
+url: https://github.com/synt0x-lab/rulemapx
+license: CC0-1.0
+keywords:
+  - CWE
+  - SAST
+  - DAST
+  - static analysis
+  - security tools
+  - dataset

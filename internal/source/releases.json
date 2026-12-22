@@ -1,0 +1,52 @@
+[
+  {
+    "tool": "codeql",
+    "version": "2.27.6",
+    "commit": "ddc0325ff08acb437bfaf503904ab96360fb169a",
+    "extractedAt": "2026-12-22T05:42:00Z"
+  },
+  {
+    "tool": "codeql",
+    "version": "2.27.7",
+    "commit": "ddc0325ff08acb437bfaf503904ab96360fb169a",
+    "extractedAt": "2026-12-22T05:42:00Z"
+  },
+  {
+    "tool": "gosec",
+    "version": "2.30.0",
+    "commit": "5eb1d104ef85ff2c905c877eb600e8c1dee33a22",
+    "extractedAt": "2026-12-21T21:35:24Z"
+  },
+  {
+    "tool": "gosec",
+    "version": "2.31.0",
+    "commit": "3e309094c05c469c5b2b2c6c07a8514f24a639f0",
+    "extractedAt": "2026-12-22T05:42:00Z"
+  },
+  {
+    "tool": "bandit",
+    "version": "1.9.4",
+    "commit": "92ae8b82fb422a639f0ed8d99e96cea769594e08",
+    "extractedAt": "2026-12-22T05:42:00Z"
+  },
+  {
+    "tool": "nuclei",
+    "version": "10.5.3",
+    "commit": "06e2a782a9a17331248f1d5b970e155b825213df",
+    "engine": {
+      "version": "3.11.1",
+      "commit": "a8c88feb4a1c8e961b7902534ce3af97e9d524a4"
+    },
+    "extractedAt": "2026-12-22T05:42:00Z"
+  },
+  {
+    "tool": "nuclei",
+    "version": "10.5.4",
+    "commit": "e7a2f7f0267cc447568b0463bf398a85685e6793",
+    "engine": {
+      "version": "3.11.1",
+      "commit": "a8c88feb4a1c8e961b7902534ce3af97e9d524a4"
+    },
+    "extractedAt": "2026-12-22T05:42:00Z"
+  }
+]
