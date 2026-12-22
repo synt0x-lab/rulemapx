@@ -7,6 +7,8 @@ tool version never change without an entry here.
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-22
+
 First release.
 
 - CodeQL 2.27.6 and 2.27.7, gosec 2.30.0 and 2.31.0, Bandit 1.9.4, ZAP 2.17.1,
