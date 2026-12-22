@@ -1,14 +1,15 @@
 #!/usr/bin/env bash
 # Turns the "## [Unreleased]" section of CHANGELOG.md into the section of a
-# release, dated today, puts an empty "## [Unreleased]" above it, and sets the
-# version and date in CITATION.cff.
+# release, dated today, puts an empty "## [Unreleased]" above it, sets the
+# version and date in CITATION.cff, and the version in the examples of
+# "## Verifying a release" in README.md.
 #
 #   tools/release-prepare.sh v1.0.0
 #
 # Only for releases (vX.Y.Z): a pre-release takes its notes from
 # "## [Unreleased]" as it is. The changelog stays untouched if the version
-# already has a section or "## [Unreleased]" is missing or empty. Nothing is
-# committed.
+# already has a section, "## [Unreleased]" is missing or empty, or README.md has
+# no example to update. Nothing is committed.
 set -euo pipefail
 
 tag=${1:?tag}
@@ -26,15 +27,32 @@ fi
 # missing or empty.
 "$(dirname "$0")/release-notes.sh" "$tag-check" "$changelog" >/dev/null
 
-heading="## [$version] - $(date +%F)"
+dir=$(dirname "$changelog")
+readme=$(mktemp)
 tmp=$(mktemp)
-trap 'rm -f "$tmp"' EXIT
+trap 'rm -f "$readme" "$tmp"' EXIT
+# Only versions of RuleMapX: vX.Y.Z and rulemapx-X.Y.Z, not the one of Go.
+awk -v v="$version" '
+	/^## / { on = $0 == "## Verifying a release" }
+	on {
+		found += gsub(/v[0-9]+\.[0-9]+\.[0-9]+/, "v" v)
+		found += gsub(/rulemapx-[0-9]+\.[0-9]+\.[0-9]+/, "rulemapx-" v)
+	}
+	{ print }
+	END { exit !found }
+' "$dir/README.md" >"$readme" || {
+	echo "release-prepare: no version in '## Verifying a release' of $dir/README.md" >&2
+	exit 1
+}
+
+heading="## [$version] - $(date +%F)"
 awk -v h="$heading" '
 	!done && $0 == "## [Unreleased]" { print; print ""; print h; done = 1; next }
 	{ print }
 ' "$changelog" >"$tmp"
 cat "$tmp" >"$changelog"
-citation=$(dirname "$changelog")/CITATION.cff
+cat "$readme" >"$dir/README.md"
+citation=$dir/CITATION.cff
 sed -i -e '/^version: /d' -e '/^date-released: /d' "$citation"
 printf 'version: %s\ndate-released: %s\n' "$version" "${heading##* - }" >>"$citation"
-echo "$changelog: '## [Unreleased]' is now '$heading', $citation has the version; review and commit both"
+echo "$changelog: '## [Unreleased]' is now '$heading', $citation and the examples in $dir/README.md have the version; review and commit all three"
